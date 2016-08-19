@@ -224,19 +224,19 @@ Example: heavySpecies = Drosophila virilis
 ##############################################
 ### GRAPHIC OPTIONS FOR CYTOSCAPE EXPORT NETWORK
 ##############################################
-Color settings are encoded in hex-RGB color code
+Color settings are encoded in hexadecimal color code following a ‘#’ symbol
   
-**colorsByTaxonomy = TEXT, hex-RGB**  
-Defines the color of the protein nodes depending to the taxonomy of the protein(s) in the node. It is a comma separated string were the first string is the scientific name of the taxonomy and the second string is the hex-RGB color code. If more than one taxonomy is present, it should be concatenated after a comma (see example).  
+**colorsByTaxonomy = TEXT, HEX_COLOR_CODE**  
+Defines the color of the protein nodes depending to the taxonomy of the protein(s) in the node. It is a comma separated string were the first string is the scientific name of the taxonomy and the second string is the HEX_COLOR_CODE color code. If more than one taxonomy is present, it should be concatenated after a comma (see example).  
 Default value if not provided: WHITE color.  
 Example: colorsByTaxonomy = Drosophila Virilis,#ff0000,Drosophila Melanogaster,#00ff00  
 
-**colorMultiTaxonomy = hex-RGB**  
+**colorMultiTaxonomy = HEX_COLOR_CODE**  
 Defines the color the protein nodes that contains more than one taxonomy.  
 Default value if not provided: WHITE color.  
 Example: colorMultiTaxonomy = #123456  
   
-**colorAlignedPeptidesEdge = hex-RGB**  
+**colorAlignedPeptidesEdge = HEX_COLOR_CODE**  
 Defines the color of the edge which connects two peptide nodes that have been aligned (makeAlignments = TRUE).  
 Default value if not provided: RED color.  
   
