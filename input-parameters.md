@@ -242,8 +242,8 @@ Default value if not provided: RED color.
   
 **proteinLabel = PROTEIN_LABEL_TYPE**  
 This parameter indicates which information will be displayed as the label of the protein nodes in the output Cytoscape networks. The possible values of this parameter are:
-    * ACC. The labels on the protein nodes will be as: 'P12345' or 'P12345, O12345'.
-    * ID. The labels on the protein nodes will be as: 'APO_HUMAN'
+* ACC. The labels on the protein nodes will be as: 'P12345' or 'P12345, O12345'.
+* ID. The labels on the protein nodes will be as: 'APO_HUMAN'
 Default value if not provided: ACC.  
   
 **minimumRatioForColor = NUMERIC_VALUE**  
