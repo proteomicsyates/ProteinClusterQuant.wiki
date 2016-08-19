@@ -13,7 +13,14 @@ This parameter takes into consideration the type/format of data for input into t
     + Column 4: ratio weight. This value can be any value measuring the quality of the ratio measurement. For example, for iTRAQ ratios, it could be the intensity of the higher peak contributing to the ratio; for SILAC it could be a measurement of the MS1 area divided by the fitting curve quality.
     + Column 5: protein accession [OPTIONAL]. This column can be avoided if a fasta file is provided with the 'fasta_file' parameter.
 
-  
+
+**collapseIndistinguishablePeptides = TRUE/FALSE**  
+In case the toggle is set to TRUE peptide nodes of individual peptides that are connected to exactly the same protein nodes are collapsed into one single peptide node.  It reduces peptide node redundancies in connected components.  
+Default value if not provided: TRUE  
+
+**collapseIndistinguishableProteins = TRUE/FALSE**  
+In case the toggle is set to TRUE protein nodes of individual proteins that are connected to exactly the same peptide nodes are collapsed into one single protein node. It reduces protein node redundancies in a connected component.  
+Default value if not provided: TRUE
 **onlyOneSpectrumPerChromatographicPeakAndPerSaltStep = TRUE/FALSE**  
 This parameter is only valid MS1-based quantitation data (like SILAC) and inputType = CENSUS_OUT.  
 When this parameter is set TRUE, it means that that only the best PSM will be taken from each chromatographic peak and salt step irrespective whether the quantification was done based on the heavy or the light peak that was identified. It prevents that a chromatographic pair gets included in the calculations twice because it was identified in light as well as in heavy. Note that using DTASelect the parameter -t 1 should be used prior to quantification and use of PCQ.  
@@ -25,7 +32,7 @@ Default value if not provided: FALSE.
 **ionsPerPeptideNodeThreshold = NUMERIC_VALUE**  
 This parameter works with the parameter \u201CionsPerPeptideNodeThresholdOn\u201D to set the minimum amount of ions per peptide node to consider it in further analysis.  
 This filter is only applied if fileType = CENSUS_CHRO, that is, for data acquired based on isobaric isotopologue labeling of peptides.  
-Default value if not provided: 8.  
+Default value if not provided: 0.  
 
 **psmsPerPeptideNodeThresholdOn = TRUE/FALSE**  
 Toggle that when set TRUE, checks if there is a threshold for minimum PSMs per peptide node.  
@@ -33,7 +40,7 @@ Default value if not provided: FALSE.
   
 **psmsPerPeptideNodeThreshold = NUMERIC_VALUE**  
 This parameter works with the parameter 'psmsPerPeptideNodeThresholdOn' to define a minimum number of PSMs per peptide node to consider it in further analysis.  
-Default value if not provided: 2.  
+Default value if not provided: 0.  
   
 **skipSingletons = TRUE/FALSE**  
 This parameter is only valid MS1-based quantitation data (like SILAC) and inputType = CENSUS_OUT.  
@@ -59,6 +66,7 @@ Examples: outliersRemovalFDR = 0.01
 **significantFDRThreshold = NUMERIC_VALUE**  
 This parameters refers to a threshold applied in the final ratio of the peptide node calculated after the ratio integration algorithm. The algorithm will report a FDR associated to each final peptide node ratio, and this threshold will determine if the peptide node is considered as significantly changing.  
 If this parameter is set, some statistics about the number of significantly regulated peptide nodes will be available in the summary file and an additional network file (XGMML) will be create containing the cluster that contains at least one peptide node with a FDR under the threshold.  
+If not provided, no statistics and additional network file is created.  
 Example: significantFDRThreshold = 0.05  
   
 ####################################
@@ -71,7 +79,7 @@ Default value if not provided: FALSE.
 
 **thresholdForSignificance = NUMERIC_VALUE**  
 This parameter dictates the threshold of the fold chance (log2 value as input) in determining significantly regulated or not in the protein pair analysis.  This parameter is for marking significance and the higher the value, the larger the difference in ratios of peptides or proteins required to be considered significantly regulated.  
-This parameters is ignored if significantProteinPairAnalysis = FALSE.  
+This parameters is ignored if applyClassificationsByProteinPairs = FALSE.  
 Default value if not provided: 2.  
 
 **iglewiczHoaglinTest = NUMERIC_VALUE**  
@@ -79,14 +87,6 @@ This parameter sets the value for the Iglewicz-Hoaglin test. Usually 3.5 is cons
 The value calculated for this test is, giving a protein pair and testing the peptide node with ratio xi, the result of the test is calculated as Mi=0.6745(xi\u2212x~)/MAD where x~ is the median of the population and MAD is the median absolute deviation of the population, considering the population all the individual PSM-level ratios in the rest of the peptide nodes of the protein pair.  
 Default value if not provided: 3.5  
 This parameter is ignored if significantProteinPairAnalysis = FALSE.  
-
-**collapseIndistinguishablePeptides = TRUE/FALSE**  
-In case the toggle is set to TRUE peptide nodes of individual peptides that are connected to exactly the same protein nodes are collapsed into one single peptide node.  It reduces peptide node redundancies in connected components.  
-Default value if not provided: TRUE  
-
-**collapseIndistinguishableProteins = TRUE/FALSE**  
-In case the toggle is set to TRUE protein nodes of individual proteins that are connected to exactly the same peptide nodes are collapsed into one single protein node. It reduces protein node redundancies in a connected component.  
-Default value if not provided: TRUE  
   
 **uniquePepOnly = TRUE/FALSE**  
 This parameter, when set to TRUE, directs PCQ to compile protein pairs with peptide nodes that are unique within a connected component. When set to FALSE a \u201Cprotein pair centric\u201D view is applied meaning that protein pairs are assembled independent of whether a peptide node for a protein pair is unique within the connected component.  
@@ -222,7 +222,7 @@ Species that was labeled heavy. When this parameter is set, some statistics are 
 Example: heavySpecies = Drosophila virilis  
   
 ##############################################
-### GRAPHIC OPTIONS FOR CYTOSCAPE EXPORT NETWORK
+### GRAPHIC OPTIONS FOR NETWORKS EXPORTED TO CYTOSCAPE
 ##############################################
 Color settings are encoded in hexadecimal color code following a ‘#’ symbol
   
