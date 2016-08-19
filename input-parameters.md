@@ -13,14 +13,14 @@ This parameter takes into consideration the type/format of data for input into t
     + Column 4: ratio weight. This value can be any value measuring the quality of the ratio measurement. For example, for iTRAQ ratios, it could be the intensity of the higher peak contributing to the ratio; for SILAC it could be a measurement of the MS1 area divided by the fitting curve quality.
     + Column 5: protein accession [OPTIONAL]. This column can be avoided if a fasta file is provided with the 'fasta_file' parameter.
 
-
 **collapseIndistinguishablePeptides = TRUE/FALSE**  
 In case the toggle is set to TRUE peptide nodes of individual peptides that are connected to exactly the same protein nodes are collapsed into one single peptide node.  It reduces peptide node redundancies in connected components.  
 Default value if not provided: TRUE  
-
+   
 **collapseIndistinguishableProteins = TRUE/FALSE**  
 In case the toggle is set to TRUE protein nodes of individual proteins that are connected to exactly the same peptide nodes are collapsed into one single protein node. It reduces protein node redundancies in a connected component.  
-Default value if not provided: TRUE
+Default value if not provided: TRUE   
+  
 **onlyOneSpectrumPerChromatographicPeakAndPerSaltStep = TRUE/FALSE**  
 This parameter is only valid MS1-based quantitation data (like SILAC) and inputType = CENSUS_OUT.  
 When this parameter is set TRUE, it means that that only the best PSM will be taken from each chromatographic peak and salt step irrespective whether the quantification was done based on the heavy or the light peak that was identified. It prevents that a chromatographic pair gets included in the calculations twice because it was identified in light as well as in heavy. Note that using DTASelect the parameter -t 1 should be used prior to quantification and use of PCQ.  
