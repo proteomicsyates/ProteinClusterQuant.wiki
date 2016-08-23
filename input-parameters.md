@@ -195,18 +195,8 @@ Example: outputSuffix = 3PSMsPerPeptideNode_NoSingletons
   
 **generateMiscellaneousFiles = TRUE/FALSE**  
 If set to TRUE, additional output files will be generated as:  
-* **prefix_cases_suffix.txt**: file in which for each Protein Pair it has two lines containing:  
-    + Protein1_ACC(s), ClassificationCase1 and Protein2_ACC(s), ClassificationCase1.  
-    Additionally, if kMeans parameter is TRUE, it will also have a new line containing:  
+* **prefix_kmeans_suffix.txt**: file in which for each Protein Pair it has a new line containing:  
     + ClassificationCase1, Protein1_ACC(s), Protein2_ACC(s), UniqueRatio1(U1), SharedRatio(S), UniqueRatio(U2).  
-* **prefix_groups_suffix.txt**: file in which for each Protein Pair it has several lines containing:  
-    + PROTEIN1_ACC(s), UniquePep1  
-    + PROTEIN2_ACC(s), UniquePep2  
-    + PROTEIN1_ACC(s), SharedPep  
-    + PROTEIN2_ACC(s), SharedPep	  		
-* **prefix_prot_suffix.txt**: file in which for each Protein_Node to Peptide_Node connection, it has a line containing:  
-    + Protein_Node_ACCs, Protein_Names, Peptide_Node_Sequences, Peptide_Node_Final_Ratio, Protein_Taxonomy  
-* **prefix_names_suffix.txt**: file for internal purposes (DELETE IT?)  
 * **prefix_proteinPairs_suffix.txt**: file containing a line per protein pair, describing the classification cases as:  
     + UniquePep1 RatioU1 Protein1 SharedPep RatioS Protein2 UniquePep2 RatioU2 ClassificationCase1 ClassificationCase2  
 
