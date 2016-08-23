@@ -9,7 +9,7 @@ This parameter takes into consideration the type/format of data for input into t
 * SEPARATED_VALUES - tab delimited data file containing the following columns:
     + Column 1: PSM identifier
     + Column 2: peptide sequence
-    + Column 3: ratio value (not log values!!).
+    + Column 3: ratio value (**not log values!!**).
     + Column 4: ratio weight. This value can be any value measuring the quality of the ratio measurement. For example, for iTRAQ ratios, it could be the intensity of the higher peak contributing to the ratio; for SILAC it could be a measurement of the MS1 area divided by the fitting curve quality.
     + Column 5: protein accession [OPTIONAL]. This column can be avoided if a fasta file is provided with the 'fasta_file' parameter.
 
