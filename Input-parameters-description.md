@@ -193,17 +193,16 @@ Suffix appended to all output files.
 This parameter is required.  
 Example: outputSuffix = 3PSMsPerPeptideNode_NoSingletons  
   
+###########################
+### OPTIONS FOR ADDITIONAL OUTPUT FILES:
+###########################
+
 **generateMiscellaneousFiles = TRUE/FALSE**  
 If set to TRUE, additional output files will be generated as:  
 * **prefix_kmeans_suffix.txt**: file in which for each Protein Pair it has a new line containing:  
     + ClassificationCase1, Protein1_ACC(s), Protein2_ACC(s), UniqueRatio1(U1), SharedRatio(S), UniqueRatio(U2).  
 * **prefix_proteinPairs_suffix.txt**: file containing a line per protein pair, describing the classification cases as:  
     + UniquePep1 RatioU1 Protein1 SharedPep RatioS Protein2 UniquePep2 RatioU2 ClassificationCase1 ClassificationCase2  
-
-
-###########################
-### OPTIONS FOR ADDITIONAL OUTPUT FILES:
-###########################
 
 **kMeans = TRUE/FALSE**  
 This parameter prints out additional lines in the output file. Each line will be referring to a protein pair, and will contain the protein accessions and the final ratios of the unique and share peptide nodes. This is useful for further analysis on MATLAB using k-means clustering.  
