@@ -1,1 +1,1 @@
-* [[Description of the input parameters file|input-parameters]]
+* [[Description of the input parameters file|Input parameters description]]
