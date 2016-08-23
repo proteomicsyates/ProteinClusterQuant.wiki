@@ -205,10 +205,6 @@ If set to TRUE, additional output files will be generated as:
 ### OPTIONS FOR ADDITIONAL OUTPUT FILES:
 ###########################
 
-**getTax = TRUE/FALSE**  
-This parameter, when set to TRUE, prints out the taxonomy of the protein in the output for proteins file (prefix_prot_sufix.txt). This is useful during species comparisons.  
-Default value of not provided: FALSE.  
-  
 **kMeans = TRUE/FALSE**  
 This parameter prints out additional lines in the output file. Each line will be referring to a protein pair, and will contain the protein accessions and the final ratios of the unique and share peptide nodes. This is useful for further analysis on MATLAB using k-means clustering.  
 Default value if not provided: TRUE.  
