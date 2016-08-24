@@ -1,8 +1,10 @@
 ProteinClusterQuant analysis uses an input parameter file that is a text file containing a set of property + value pairs as described here:   
 + [[Algorithm main parameters, thresholds and filters|Input parameters description#algorithm-main-parameters-thresholds-and-filters]]   
-+ [[Peptide node ratio calculation algorithm|Input parameters description#peptide-node-ratio-calculation-algorithm]]
-+ [[Protein pair analysis parameters|Input parameters description#Protein-pair-analysis-parameters]]
-+ [[Peptide sequence alignment parameters|Peptide-sequence-alignment-parameters]]
++ [[Peptide node ratio calculation algorithm parameters|Input parameters description#peptide-node-ratio-calculation-algorithm-parameters]]
++ [[Protein pair analysis parameters|Input parameters description#protein-pair-analysis-parameters]]
++ [[Peptide sequence alignment parameters|Input parameters description#peptide-sequence-alignment-parameters]]
++ [[Parameters to properly read in the database and assign peptides to proteins|Input parameters description#parameters-to -properly-read-in-the-database-and-assign-peptides-to-proteins]]
++ [[Input files and folders parameters|Input parameters description#input files and folders parameters]]
 
 ### Algorithm main parameters, thresholds and filters:
 
@@ -53,7 +55,7 @@ When this parameter is set to TRUE, the singletons (quantified peptides only det
 **labelSwap = TRUE/FALSE**  
 This parameter should only be set to TRUE when a label swap experiment is analyzed, e.g. experiments are analyzed simultaneously in which sample 1 was labeled light and sample 2 heavy in one experiment(s) and sample 1 labeled heavy and sample 2 labeled light in another set of experiments.  
   
-### Peptide node ratio calculation algorithm  
+### Peptide node ratio calculation algorithm parameters  
 
 Minimal parameters needed to perform the quantitative analysis within the protein-peptide network. [Mol Cell Proteomics. 2011 Jan;10(1):M110.003335. doi: 10.1074/mcp.M110.003335. Epub 2010 Aug 31.](http://www.ncbi.nlm.nih.gov/pubmed/20807836)  
   
@@ -72,7 +74,8 @@ If this parameter is set, some statistics about the number of significantly regu
 If not provided, no statistics and additional network file is created.  
 Example: significantFDRThreshold = 0.05  
   
-### Protein pair analysis parameters
+
+### Protein pair analysis parameters  
 
 **applyClassificationsByProteinPairs = TRUE/FALSE**   
 If this parameter is set to TRUE, the protein pair analysis is performed. If is set to FALSE, all the other parameters in this section will be ignored.  
@@ -117,9 +120,9 @@ This value determines how many aminoacids have to consecutively be identical to 
 Default value if not provided: 6.  
 Example: minConsecutiveIdenticalAlignment = 6  
   
-############################################################################
-### PARAMETERS TO PROPERLY READ IN THE DATABASE AND ASSIGN PEPTIDES TO PROTEINS:
-############################################################################
+
+### Parameters to properly read in the database and assign peptides to proteins  
+
 In case the input files doesn't contains all the peptide-to-protein connections (because the software who generated them remove some of the subset proteins or performed a protein inference heuristic), you can use a protein sequence database in order to map all the possible peptide-to-protein connections without losing any isoform for example.   
 Note: These parameters should be set according to the initial parameters used to search the database for identified peptide hits as well as how the search results were filtered.  
   
@@ -147,9 +150,7 @@ Default value if not provided: FALSE.
 **fastaFile = FILEPATH**  
 Full path in which a FASTA database file is located  
 
-##########################
-### INPUT FILES AND FOLDERS:
-##########################
+### Input files and folders parameters
 
 **inputFilePath = FILEPATH**   
 Full path of the folder in which all the input files are located.   
