@@ -3,8 +3,8 @@ In case a significantly different peptide node is present, protein pairs are fur
 
 
 When analyzing protein pairs, two different schemata were used:  
-+ [[Classification schema 1|Classification schema#classification schema 1]]
-+ [[Classification schema 2|Classification schema#classification schema 2]]
++ [[Classification schema 1|Classification schemata#classification schema 1]]
++ [[Classification schema 2|Classification schemata#classification schema 2]]
 
 
 ### Classification schema 1:   
