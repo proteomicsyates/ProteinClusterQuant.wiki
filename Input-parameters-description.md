@@ -1,10 +1,13 @@
 ProteinClusterQuant analysis uses an input parameter file that is a text file containing a set of property + value pairs as described here:   
 + [[Algorithm main parameters, thresholds and filters|Input parameters description#algorithm-main-parameters-thresholds-and-filters]]   
 + [[Peptide node ratio calculation algorithm parameters|Input parameters description#peptide-node-ratio-calculation-algorithm-parameters]]
-+ [[Protein pair analysis parameters|Input parameters description#protein-pair-analysis-parameters]]
-+ [[Peptide sequence alignment parameters|Input parameters description#peptide-sequence-alignment-parameters]]
-+ [[Parameters to properly read in the database and assign peptides to proteins|Input parameters description#parameters-to -properly-read-in-the-database-and-assign-peptides-to-proteins]]
++ [[Protein pair analysis parameters|Input parameters description#protein pair analysis parameters]]
++ [[Peptide sequence alignment parameters|Input parameters description#peptide sequence alignment parameters]]
++ [[Parameters to properly read in the database and assign peptides to proteins|Input parameters description#parameters to  properly read in the database and assign peptides to proteins]]
 + [[Input files and folders parameters|Input parameters description#input files and folders parameters]]
++ [[Additional output files parameters|Input parameters description#additional output files parameters]]
++ [[Species comparison parameters|Input parameters description#species comparison parameters]]
++ [[Graphic options for networks exported to Cytoscape (XGMML files)|Input parameters description#graphic options for networks exported to cytoscape (xgmml files)]]  
 
 ### Algorithm main parameters, thresholds and filters:
 
@@ -193,9 +196,8 @@ Suffix appended to all output files.
 This parameter is required.  
 Example: outputSuffix = 3PSMsPerPeptideNode_NoSingletons  
   
-###########################
-### OPTIONS FOR ADDITIONAL OUTPUT FILES:
-###########################
+
+### Additional output files parameters
 
 **generateMiscellaneousFiles = TRUE/FALSE**  
 If set to TRUE, additional output files will be generated as:  
@@ -211,9 +213,7 @@ Default value if not provided: TRUE.
 **printOnlyFirstGene= TRUE/FALSE**  
 When this is set to TRUE, the program prints only the first gene when collapsing several proteins.  This is applicable to the output files, but it is particularly useful for the tooltip on the proteins in the Cytoscape network visualization in order to avoid over-crowded tooltip text boxes.  
   
-###############################
-### SPECIES COMPARISON PARAMETERS
-###############################
+### Species comparison parameters
 These parameters are meant for experiments in which each of the sample used for relative quantification may be from a different species.  If two different species have been labelled heavy and light, respectively, these parameters will allow the program to estimate the number of incorrect quantifications. Needs to match with the scientific annotation of the species in Uniprot.  
   
 **lightSpecies = TEXT**  
@@ -224,10 +224,8 @@ Example: lightSpecies = Drosophila virilis
 Species that was labeled heavy. When this parameter is set, some statistics are shown in the output summary file.  
 Example: heavySpecies = Drosophila virilis  
   
-##############################################
-### GRAPHIC OPTIONS FOR NETWORKS EXPORTED TO CYTOSCAPE
-##############################################
-Color settings are encoded in hexadecimal color code following a ‘#’ symbol
+### Graphic options for networks exported to Cytoscape (XGMML files)  
+_Color settings are encoded in hexadecimal color code following a ‘#’ symbol_
   
 **colorsByTaxonomy = TEXT, HEX_COLOR_CODE**  
 Defines the color of the protein nodes depending to the taxonomy of the protein(s) in the node. It is a comma separated string were the first string is the scientific name of the taxonomy and the second string is the HEX_COLOR_CODE color code. If more than one taxonomy is present, it should be concatenated after a comma (see example).  
