@@ -5,18 +5,18 @@ Each XGMML file contain a protein-peptide network, that can contain more than on
 In order to open the network in Cytoscape:    
 `1. Open Cytoscape.`  
 `2. Click on Import Network From File.`  
- ![Import Network File](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/import_network_file.png)   
+ ![Import Network File button in Cytoscape](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/import_network_file.png)   
 `or go to menu: File -> Import -> Network -> File...`  
 `or press CTRL+L`  
 `3. Select the XGMML file you want to open. Then, the file will be loaded.`  
 `4. Click on Apply Preferred Layout in order to see the network properly in the screen.`  
-![Apply preferred layout](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/apply_preferred_layout.png)
+![Apply preferred layout button in Cytoscape](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/apply_preferred_layout.png)
 
 Once you open the file, you can zoom in and zoom out to look for particular clusters and nodes. 
 ![Protein cluster exmaple](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/network_example_1.png)  
  
 You can also use the **Search** text box on the top right in order to search for particular protein, peptides or any associated feature.  
-![Protein cluster example](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/search_text_box.png)  
+![Search input box in Cytoscape](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/search_text_box.png)  
  
 The following table shows which are the features that are encoded in the network and therefore are searchable through the Cytoscape **Search** feature:  
 
