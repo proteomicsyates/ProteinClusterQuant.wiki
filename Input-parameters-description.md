@@ -7,7 +7,7 @@ ProteinClusterQuant analysis uses an input parameter file that is a text file co
 + [[Input files and folders parameters|Input parameters description#input files and folders parameters]]
 + [[Additional output files parameters|Input parameters description#additional output files parameters]]
 + [[Species comparison parameters|Input parameters description#species comparison parameters]]
-+ [[Graphic options for networks exported to Cytoscape (XGMML files)|Input parameters description#graphic options for networks exported to cytoscape (xgmml files)]]  
++ [[Graphic options for networks exported to Cytoscape (XGMML files)|Input parameters description#graphic-options-for-networks-exported-to-cytoscape-xgmml-files]]  
 
 ### Algorithm main parameters, thresholds and filters:
 
