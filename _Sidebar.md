@@ -1,1 +1,2 @@
-* [[Description of the input parameters file|Input parameters description]]
+* [[Input parameters file|Input parameters description]]
+* [[XGMML output files|XGMML files]]
