@@ -5,6 +5,9 @@ Each XGMML file contain a protein-peptide network, that can contain more than on
 In order to open the network in Cytoscape:    
 `1. Open Cytoscape.`  
 `2. Click on Import Network From File.`  
+ ![Import Network File](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/import_network_file.png)   
+`or go to menu: File -> Import -> Network -> File...`  
+`or press CTRL+L`  
 `3. Select the XGMML file you want to open. Then, the file will be loaded.`  
 `4. Click on Apply Preferred Layout in order to see the network properly in the screen.`  
 
