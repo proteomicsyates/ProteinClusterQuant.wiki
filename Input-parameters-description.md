@@ -8,6 +8,8 @@ ProteinClusterQuant analysis uses an input parameter file that is a text file co
 + [[Additional output files parameters|Input parameters description#additional output files parameters]]
 + [[Species comparison parameters|Input parameters description#species comparison parameters]]
 + [[Graphic options for networks exported to Cytoscape (XGMML files)|Input parameters description#graphic-options-for-networks-exported-to-cytoscape-xgmml-files]]  
+  
+***
 
 ### Algorithm main parameters, thresholds and filters:
 
@@ -57,7 +59,8 @@ When this parameter is set to TRUE, the singletons (quantified peptides only det
   
 **labelSwap = TRUE/FALSE**  
 This parameter should only be set to TRUE when a label swap experiment is analyzed, e.g. experiments are analyzed simultaneously in which sample 1 was labeled light and sample 2 heavy in one experiment(s) and sample 1 labeled heavy and sample 2 labeled light in another set of experiments.  
-  
+
+***
 ### Peptide node ratio calculation algorithm parameters  
 
 Minimal parameters needed to perform the quantitative analysis within the protein-peptide network. [Mol Cell Proteomics. 2011 Jan;10(1):M110.003335. doi: 10.1074/mcp.M110.003335. Epub 2010 Aug 31.](http://www.ncbi.nlm.nih.gov/pubmed/20807836)  
@@ -77,7 +80,7 @@ If this parameter is set, some statistics about the number of significantly regu
 If not provided, no statistics and additional network file is created.  
 Example: significantFDRThreshold = 0.05  
   
-
+***
 ### Protein pair analysis parameters  
 
 **applyClassificationsByProteinPairs = TRUE/FALSE**   
@@ -123,11 +126,11 @@ This value determines how many aminoacids have to consecutively be identical to 
 Default value if not provided: 6.  
 Example: minConsecutiveIdenticalAlignment = 6  
   
-
+***
 ### Parameters to properly read in the database and assign peptides to proteins  
 
-In case the input files doesn't contains all the peptide-to-protein connections (because the software who generated them remove some of the subset proteins or performed a protein inference heuristic), you can use a protein sequence database in order to map all the possible peptide-to-protein connections without losing any isoform for example.   
-Note: These parameters should be set according to the initial parameters used to search the database for identified peptide hits as well as how the search results were filtered.  
+_In case the input files doesn't contains all the peptide-to-protein connections (because the software who generated them remove some of the subset proteins or performed a protein inference heuristic), you can use a protein sequence database in order to map all the possible peptide-to-protein connections without losing any isoform for example.   _
+_Note: These parameters should be set according to the initial parameters used to search the database for identified peptide hits as well as how the search results were filtered._  
   
 **enzymeArray =  TEXT, TEXT, ...**  
 This parameter specify the aminoacids where protease cleaves. Note: amino acids that are recognized as cleavage site are provided as comma-separated (',') values.  
@@ -196,7 +199,7 @@ Suffix appended to all output files.
 This parameter is required.  
 Example: outputSuffix = 3PSMsPerPeptideNode_NoSingletons  
   
-
+***
 ### Additional output files parameters
 
 **generateMiscellaneousFiles = TRUE/FALSE**  
@@ -212,9 +215,10 @@ Default value if not provided: TRUE.
   
 **printOnlyFirstGene= TRUE/FALSE**  
 When this is set to TRUE, the program prints only the first gene when collapsing several proteins.  This is applicable to the output files, but it is particularly useful for the tooltip on the proteins in the Cytoscape network visualization in order to avoid over-crowded tooltip text boxes.  
-  
+
+***
 ### Species comparison parameters
-These parameters are meant for experiments in which each of the sample used for relative quantification may be from a different species.  If two different species have been labelled heavy and light, respectively, these parameters will allow the program to estimate the number of incorrect quantifications. Needs to match with the scientific annotation of the species in Uniprot.  
+_These parameters are meant for experiments in which each of the sample used for relative quantification may be from a different species.  If two different species have been labelled heavy and light, respectively, these parameters will allow the program to estimate the number of incorrect quantifications. Needs to match with the scientific annotation of the species in Uniprot._  
   
 **lightSpecies = TEXT**  
 Species that was labeled light. When this parameter is set, some statistics are shown in the output summary file.  
@@ -224,6 +228,7 @@ Example: lightSpecies = Drosophila virilis
 Species that was labeled heavy. When this parameter is set, some statistics are shown in the output summary file.  
 Example: heavySpecies = Drosophila virilis  
   
+***
 ### Graphic options for networks exported to Cytoscape (XGMML files)  
 _Color settings are encoded in hexadecimal color code following a ‘#’ symbol_
   
