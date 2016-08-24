@@ -14,7 +14,7 @@ The following table shows which are the features that are encoded in the network
 
 Feature name | Peptide Node | Protein Node | Description
 :-- | :-- | :-- | :-- |
-ACC |  | Protein Accession Number | [UniProt accession number](http://www.uniprot.org/help/accession_numbers), i.e. _A2BC19, P12345, A0A022YWF9_. If the protein node contains more than one protein, they will be listed separated by spaces. |
+ACC |  | UniProt protein Accessions | [UniProt accession number](http://www.uniprot.org/help/accession_numbers), i.e. _A2BC19, P12345, A0A022YWF9_. If the protein node contains more than one protein, they will be listed separated by spaces. |
 ID |	| Uniprot entry name | [UniProt entry name](http://www.uniprot.org/help/entry_name) (formerly called ID) associated with the protein, i.e. _INS_HUMAN, INS1_MOUSE and INS2_MOUSE_|
 Classification1Case | |  0-7 | See [[Classification Schemas | Classification Schemas]] |
 Classification2Case | |	 1-7 |	See [[Classification Schemas |Classification Schemas]]
@@ -42,7 +42,7 @@ ProteinDescription | | Protein description | Description of the proteins of the 
 shared name | Peptide sequences | UniProt protein Accessions | Identifier of the node.|
 significant | Boolean | | 0 for False, 1 for True | 
 Species	| | Species | Taxonomy species of the protein in the protein node.| 
-UniprotKB | | UniProt protein accession | [UniProt accession number](http://www.uniprot.org/help/accession_numbers). If the protein node contains more than one protein, they will be listed separated by spaces. 
+UniprotKB | | UniProt protein Accessions | [UniProt accession number](http://www.uniprot.org/help/accession_numbers). If the protein node contains more than one protein, they will be listed separated by spaces. 
 uniquePeptide | Boolean | | Whether the peptide is unique (is connected only to *one* protein) or not|
 uniquePeptideNode | Boolean | | Whether the peptide node is unique (is connected only to *one* protein node) or not|
 Variance | decimal | | Calculated variance associated with the peptide node ratio. A lower variance means a more reliable ratio.  | 
