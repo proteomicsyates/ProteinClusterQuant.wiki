@@ -13,9 +13,12 @@ In order to open the network in Cytoscape:
 ![Apply preferred layout](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/apply_preferred_layout.png)
 
 Once you open the file, you can zoom in and zoom out to look for particular clusters and nodes. 
-![Protein cluster exmaple](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/network_example_1.png) 
-You can also use the **search** button on the top right in order to search for particular protein, peptides or any associated feature.  
-The following table shows which are the features that are encoded in the network and therefore are searchable through  the Cytoscape search feature:  
+![Protein cluster exmaple](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/network_example_1.png)  
+ 
+You can also use the **Search** text box on the top right in order to search for particular protein, peptides or any associated feature.  
+![Protein cluster exmaple](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/search_text_box.png)  
+ 
+The following table shows which are the features that are encoded in the network and therefore are searchable through the Cytoscape **Search** feature:  
 
 Feature name | Peptide Node | Protein Node | Description
 :-- | :-- | :-- | :-- |
