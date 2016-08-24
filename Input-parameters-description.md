@@ -1,4 +1,4 @@
-ProteinClusterQuant analysis uses an input parameter file that is a text file containing a set of property + value pairs as described here:   
+ProteinClusterQuant analysis uses an input parameter file that is a text file containing a set of `property = value` pairs as described here:   
 + [[Algorithm main parameters, thresholds and filters|Input parameters description#algorithm-main-parameters-thresholds-and-filters]]   
 + [[Peptide node ratio calculation algorithm parameters|Input parameters description#peptide-node-ratio-calculation-algorithm-parameters]]
 + [[Protein pair analysis parameters|Input parameters description#protein pair analysis parameters]]
