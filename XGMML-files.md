@@ -16,7 +16,7 @@ Once you open the file, you can zoom in and zoom out to look for particular clus
 ![Protein cluster exmaple](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/network_example_1.png)  
  
 You can also use the **Search** text box on the top right in order to search for particular protein, peptides or any associated feature.  
-![Protein cluster exmaple](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/search_text_box.png)  
+![Protein cluster example](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/search_text_box.png)  
  
 The following table shows which are the features that are encoded in the network and therefore are searchable through the Cytoscape **Search** feature:  
 
