@@ -10,6 +10,7 @@ In order to open the network in Cytoscape:
 `or press CTRL+L`  
 `3. Select the XGMML file you want to open. Then, the file will be loaded.`  
 `4. Click on Apply Preferred Layout in order to see the network properly in the screen.`  
+![Apply preferred layour](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/apply_preferred_layout.png)
 
 Once you open the file, you can zoom in and zoom out to look for particular clusters and nodes.  
 You can also use the **search** button on the top right in order to search for particular protein, peptides or any associated feature.  
