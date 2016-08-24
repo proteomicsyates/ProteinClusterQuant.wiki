@@ -27,7 +27,7 @@ Classification code | Description| Is inconsistent?|
     + The **outcome** of the statistical test is **binary**, there is either a significantly different ratio value associated with one of the three peptide nodes in one cluster (Classification cases 1-4) or not (Classification cases 6-7).
     + In case a significantly different peptide node is present, protein pairs are further distinguished based on the peptide node’s connectivity: one edge (unique) (Classification codes 3 and 4) or two edges (shared) or three or more edges (shared by a third or more protein nodes).
     + In case of having a **significant shared peptide** in the protein pair, **a connectivity of more than two edges can explain the shared peptide node’s significance** within the protein pair analyzed (Classification code 2). **If only two edges are identified, the ratio measurement of the shared peptide node remains unexplained** (Classification code 1).  Thus it is either an incorrect measurement or caused by an additional protein edge not identified in the experiment and thus remains unexplained.  
-   + In classification schema 1 **significance is defined by a minimal value threshold that is set by the user** ([[thresholdForSignificance|Input-parameters-description#protein-pair-analysis-parameters]] parameter).  
+   + In classification schema 2 **significance is defined by a minimal value threshold that is set by the user** ([[thresholdForSignificance|Input-parameters-description#protein-pair-analysis-parameters]] parameter).  
 
 
 Classification code | Description| Is inconsistent?|
