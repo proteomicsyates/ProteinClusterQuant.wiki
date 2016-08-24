@@ -1,6 +1,10 @@
-#####################################################
-### ALGORITHM MAIN PARAMETERS, THRESHOLDS AND FILTERS:
-#####################################################
+ProteinClusterQuant analysis uses an input parameter file that is a text file containing a set of property + value pairs as described here:   
++ [[Algorithm main parameters, thresholds and filters|Input parameters description#algorithm-main-parameters-thresholds-and-filters]]   
++ [[Peptide node ratio calculation algorithm|Input parameters description#peptide-node-ratio-calculation-algorithm]]
++ [[Protein pair analysis parameters|Input parameters description#Protein-pair-analysis-parameters]]
++ [[Peptide sequence alignment parameters|Peptide-sequence-alignment-parameters]]
+
+### Algorithm main parameters, thresholds and filters:
 
 **inputType = FILE_TYPE**  
 This parameter takes into consideration the type/format of data for input into the program. The possible values for the file type are:
@@ -49,9 +53,8 @@ When this parameter is set to TRUE, the singletons (quantified peptides only det
 **labelSwap = TRUE/FALSE**  
 This parameter should only be set to TRUE when a label swap experiment is analyzed, e.g. experiments are analyzed simultaneously in which sample 1 was labeled light and sample 2 heavy in one experiment(s) and sample 1 labeled heavy and sample 2 labeled light in another set of experiments.  
   
-##########################################
-### PEPTIDE NODE RATIO INTEGRATION ALGORITHM
-##########################################
+### Peptide node ratio calculation algorithm  
+
 Minimal parameters needed to perform the quantitative analysis within the protein-peptide network. [Mol Cell Proteomics. 2011 Jan;10(1):M110.003335. doi: 10.1074/mcp.M110.003335. Epub 2010 Aug 31.](http://www.ncbi.nlm.nih.gov/pubmed/20807836)  
   
 **performRatioIntegration = TRUE/FALSE**  
@@ -69,9 +72,7 @@ If this parameter is set, some statistics about the number of significantly regu
 If not provided, no statistics and additional network file is created.  
 Example: significantFDRThreshold = 0.05  
   
-####################################
-### PROTEIN PAIR ANALYSIS PARAMETERS
-####################################
+### Protein pair analysis parameters
 
 **applyClassificationsByProteinPairs = TRUE/FALSE**   
 If this parameter is set to TRUE, the protein pair analysis is performed. If is set to FALSE, all the other parameters in this section will be ignored.  
@@ -92,9 +93,7 @@ This parameter is ignored if significantProteinPairAnalysis = FALSE.
 This parameter, when set to TRUE, directs PCQ to compile protein pairs with peptide nodes that are unique within a connected component. When set to FALSE a \u201Cprotein pair centric\u201D view is applied meaning that protein pairs are assembled independent of whether a peptide node for a protein pair is unique within the connected component.  
 Default value if not provided: TRUE.  
 
-#######################################
-### PEPTIDE SEQUENCE ALIGNMENT PARAMETERS
-#######################################
+### Peptide sequence alignment parameters
 As an option for the user, peptide-to-peptide sequence alignments can be performed in order to detect analogous and orthologous sequences and cluster them in the same connect component. This could be useful for a multi-species comparison analysis.  
 
 **makeAlignments = TRUE/FALSE**  
