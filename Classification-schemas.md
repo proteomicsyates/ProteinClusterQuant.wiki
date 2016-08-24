@@ -4,6 +4,7 @@ When analyzing protein pairs, two different schemata were used:
   
 ### Classification schema 1:   
 + The **classification schema 1** separates out all of the possible outcomes of protein pairing based on statistical testing.  
+    + Because statistical testing requires repeated measurements within each peptide node, it is **more applicable to data sets with many repeated peptide measurements** and in which measurements with an infinity value are rare.
     + This type of classification was made to take infinity values (+INF or –INF) into account.  
     + The classification schema can analyze and categorize protein pairs of which peptide nodes are all infinities, infinities mixed with ratio values, and all ratio values.  
     + It does not further consider protein pairs of which one of the peptide nodes has not been quantified (Classification case 5).  
@@ -23,7 +24,6 @@ Classification code | Description| Is inconsistent?|
 
 ### Classification schema 2:  
 + The **classification schema 2** separate out all of the possible outcomes of protein pairing based on a **user-defined cutoff threshold**.  
-    + Because statistical testing requires repeated measurements within each peptide node, it is **more applicable to data sets with many repeated peptide measurements** and in which measurements with an infinity value are rare.
     + The **outcome** of the statistical test is **binary**, there is either a significantly different ratio value associated with one of the three peptide nodes in one cluster (Classification cases 1-4) or not (Classification cases 6-7).
     + In case a significantly different peptide node is present, protein pairs are further distinguished based on the peptide node’s connectivity: one edge (unique) (Classification codes 3 and 4) or two edges (shared) or three or more edges (shared by a third or more protein nodes).
     + In case of having a **significant shared peptide** in the protein pair, **a connectivity of more than two edges can explain the shared peptide node’s significance** within the protein pair analyzed (Classification code 2). **If only two edges are identified, the ratio measurement of the shared peptide node remains unexplained** (Classification code 1).  Thus it is either an incorrect measurement or caused by an additional protein edge not identified in the experiment and thus remains unexplained.  
