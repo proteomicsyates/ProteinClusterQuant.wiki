@@ -1,4 +1,4 @@
-**[XGMML files](https://en.wikipedia.org/wiki/XGMML)** (the e**X**tensible **G**raph **M**arkup and **M**odeling **L**anguage) are files that can be opened in [Cytoscape](http://cytoscape.org/).  
+**[XGMML files](https://en.wikipedia.org/wiki/XGMML)** (the e**X**tensible **G**raph **M**arkup and **M**odeling **L**anguage) are files that can be opened in [Cytoscape](http://cytoscape.org/). ProteinclusterQuant exports the data in that format in order to visualize the protein-peptide network and the quantitative analysis.  
   
 Each XGMML file contain a protein-peptide network, that can contain more than one protein cluster or connected component. 
 
