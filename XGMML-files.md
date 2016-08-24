@@ -45,5 +45,5 @@ Species	| | Species | Taxonomy species of the protein in the protein node.|
 UniprotKB | | UniProt protein Accessions | [UniProt accession number](http://www.uniprot.org/help/accession_numbers). If the protein node contains more than one protein, they will be listed separated by spaces. 
 uniquePeptide | Boolean | | Whether the peptide is unique (is connected only to *one* protein) or not|
 uniquePeptideNode | Boolean | | Whether the peptide node is unique (is connected only to *one* protein node) or not|
-Variance | decimal | | Calculated variance associated with the peptide node ratio. A lower variance means a more reliable ratio.  | 
-Weight	| decimal | | Calculated weight associated with the peptide node ratio. A higher weight means a more reliable ratio.| 
+Variance | Decimal | | Calculated variance associated with the peptide node ratio. A lower variance means a more reliable ratio.  | 
+Weight	| Decimal | | Calculated weight associated with the peptide node ratio. A higher weight means a more reliable ratio.| 
