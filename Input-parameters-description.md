@@ -72,13 +72,13 @@ Default value if not provided: FALSE.
 **outliersRemovalFDR = NUMERIC_VALUE**  
 At each level of quantitative data integration (for example from PSM to peptide) outlier values are removed in case they are below a specified FDR. It allows to remove measurement values that are a result of an error of measurement.
 In case no numeric value is specified, the removal of outliers will not be performed.  
-Examples: outliersRemovalFDR = 0.01  
+Examples: _outliersRemovalFDR = 0.01  _
 
 **significantFDRThreshold = NUMERIC_VALUE**  
 This parameters refers to a threshold applied in the final ratio of the peptide node calculated after the ratio integration algorithm. The algorithm will report a FDR associated to each final peptide node ratio, and this threshold will determine if the peptide node is considered as significantly changing.  
 If this parameter is set, some statistics about the number of significantly regulated peptide nodes will be available in the summary file and an additional network file (XGMML) will be create containing the cluster that contains at least one peptide node with a FDR under the threshold.  
 If not provided, no statistics and additional network file is created.  
-Example: significantFDRThreshold = 0.05  
+Example: _significantFDRThreshold = 0.05  _
   
 ***
 ### Protein pair analysis parameters  
@@ -114,17 +114,17 @@ Default value if not provided: FALSE.
 **finalAlignmentScore = NUMERIC_VALUE**  
 This parameter sets the limit for the final alignment score from the Needleman-Wunsch alignment algorithm. Only alignments of peptide sequences with an score greater than that will be reported in the results.  
 Default value if not provided: 30.  
-Example: finalAlignmentScore = 30  
+Example: _finalAlignmentScore = 30  _
   
 **sequenceIdentity = NUMERIC_VALUE**  
 This parameter sets the threshold on the sequence identify score from the Needleman-Wunsch alignment algorithm. Only alignments above that threshold will be considered in the analysis.  
 Default value if not provided: 0.8.  
-Example: sequenceIdentity = 0.8  
+Example: _sequenceIdentity = 0.8  _
   
 **minConsecutiveIdenticalAlignment = NUMERIC_VALUE**  
 This value determines how many aminoacids have to consecutively be identical to be considered a valid alignment.
 Default value if not provided: 6.  
-Example: minConsecutiveIdenticalAlignment = 6  
+Example: _minConsecutiveIdenticalAlignment = 6_  
   
 ***
 ### Parameters to properly read in the database and assign peptides to proteins  
@@ -137,17 +137,17 @@ This parameter specify the aminoacids where protease cleaves. Note: amino acids 
 Trypsin cleaves at K and R, so 'K,R' should set here.  
 LysC cleaves at K only, so 'K' should be set here.  
 Default value if not provided: K,R  
-Example: enzymeArray = K,R 
+Example: _enzymeArray = K,R_ 
   
 **missedCleavages = NUMERIC_VALUE**  
 This parameter allows the user to select how many missed cleavages were allowed in the search of the spectra.  
 Default value if not provided: 0.  
-Example: missedCleavages = 2  
+Example: _missedCleavages = 2_  
   
 **discardDecoys = TEXT**  
 Regular expression for discarding decoys from input files.  
 If empty or not provided, no decoys will be discarded from input files.  
-Example: discardDecoys = Reverse_  
+Example: _discardDecoys = Reverse__  
 
 **ignoreNotFoundPeptidesInDB = TRUE/FALSE**  
 If this parameter is set to TRUE, PCQ will check that all the peptides provided in the input files are found in the FASTA file (if provided). This is useful in order to check that the fasta in-silico digestion parameters are set correctly as well as in order to ensure that the correct database is being used.  
@@ -161,43 +161,43 @@ Full path in which a FASTA database file is located
 **inputFilePath = FILEPATH**   
 Full path of the folder in which all the input files are located.   
 Default value if not provided: the system user\u2019s home folder.   
-Example: inputFilePath = C:\\Users\\Salva\\Desktop\\data\\PINT projects\\Fibulin\\LacZ  
+Example: _inputFilePath = C:\\Users\\Salva\\Desktop\\data\\PINT projects\\Fibulin\\LacZ_  
 
 **inputFiles = EXP_NAME[FILE_NAME1, FILE_NAME2, ...] | EXP2_NAME[FILE_NAME4, FILE_NAME5, ...]**  
 This parameter specifies the input files to be used and groups them into groups, in order to be treated properly. EXP_NAME is an internal tag for the group of files provided subsequently between brackets. Several groups are separated by '|'. Several file names are separated by ','. File names don't include path names, because they are expected to be found in the folder specified by the inputFilePath parameter.  
 This parameter is required.  
 Examples:  
-* DmDv[DmDv_rep1.xml, DmDv_rep2.xml, DmDv_rep3.xml] | DvDm[DvDm_rep1.xml, DvDm_rep2.xml, DvDm_rep3.xml]
-* A_Embryos[A_Embryos_rep1.xml, A_Embryos_rep2.xml, A_Embryos_rep3.xml]
-* isobaric_HEK[isobaric_HEK.xml]
-* CFBEvsHSB[CFBEvsHBE.xml]
-* Fibulin_LacZ[Fibulin_LacZ_rep1.txt, Fibulin_LacZ_rep2.txt, Fibulin_LacZ_rep3.txt]
+* _DmDv[DmDv_rep1.xml, DmDv_rep2.xml, DmDv_rep3.xml] | DvDm[DvDm_rep1.xml, DvDm_rep2.xml, DvDm_rep3.xml]_
+* _A_Embryos[A_Embryos_rep1.xml, A_Embryos_rep2.xml, A_Embryos_rep3.xml]_
+* _isobaric_HEK[isobaric_HEK.xml]_
+* _CFBEvsHSB[CFBEvsHBE.xml]_
+* _Fibulin_LacZ[Fibulin_LacZ_rep1.txt, Fibulin_LacZ_rep2.txt, Fibulin_LacZ_rep3.txt]_
 
 **uniprotReleasesFolder = FILEPATH**  
 This parameter points to the folder where the UniProt annotations are going to be automatically stored in the machine were PCQ runs. UniProt annotations are retrieved from the latest version of UniProtKB in order to associate gene names, taxonomies, etc... that may not be available in the protein description line provided in the input files.  
 This process may take some time and some disk space, depending on the dataset size. However, once the annotations are locally stored, PCQ will retrieve the annotations from the local resource, taking just a few seconds.  
 Default value if not provided: the system user\u2019s home directory.  
-Example: uniprotReleasesFolder = C:\\Users\\Salva\\Desktop\\tmp\\uniprotKB  
+Example: _uniprotReleasesFolder = C:\\Users\\Salva\\Desktop\\tmp\\uniprotKB_  
   
 **uniprotVersion = FORMATED_DATE**  
 This parameter states the Uniprot release to use, corresponding to the subfolder name created in the folder stated by the uniprotReleasesFolder.  
 Leave blank for getting latest version annotations. In that case, each month, UniProtKB releases a new version of the database and therefore PCQ will retrieve the information from Uniprot again and will store a new version of the annotations, creating a subfolder with the release date.  
-Example: uniprotVersion = 2016_07  
+Example: _uniprotVersion = 2016_07_  
   
 **outputFilePath = FILEPATH**  
 This parameter points to the folder in which all output files will be generated on computer.  
 Default value if not provided: system user\u2019s home folder.  
-Example: outputFilePath = C:\\Users\\Salva\\Desktop\\data\\Fibulin\\LacZ\\quant  
+Example: _outputFilePath = C:\\Users\\Salva\\Desktop\\data\\Fibulin\\LacZ\\quant_  
 
 **outputPrefix = TEXT**  
 Prefix appended to all output files.  
 This parameter is required.  
-Example: outputPrefix = Fibulin_LacZ_OLD_DB  
+Example: _outputPrefix = Fibulin_LacZ_OLD_DB_  
   
 **outputSuffix = TEXT**  
 Suffix appended to all output files.  
 This parameter is required.  
-Example: outputSuffix = 3PSMsPerPeptideNode_NoSingletons  
+Example: _outputSuffix = 3PSMsPerPeptideNode_NoSingletons_  
   
 ***
 ### Additional output files parameters
@@ -205,9 +205,9 @@ Example: outputSuffix = 3PSMsPerPeptideNode_NoSingletons
 **generateMiscellaneousFiles = TRUE/FALSE**  
 If set to TRUE, additional output files will be generated as:  
 * **prefix_kmeans_suffix.txt**: file in which for each Protein Pair it has a new line containing:  
-    + ClassificationCase1, Protein1_ACC(s), Protein2_ACC(s), UniqueRatio1(U1), SharedRatio(S), UniqueRatio(U2).  
+    + _ClassificationCase1, Protein1_ACC(s), Protein2_ACC(s), UniqueRatio1(U1), SharedRatio(S), UniqueRatio(U2)_  
 * **prefix_proteinPairs_suffix.txt**: file containing a line per protein pair, describing the classification cases as:  
-    + UniquePep1 RatioU1 Protein1 SharedPep RatioS Protein2 UniquePep2 RatioU2 ClassificationCase1 ClassificationCase2  
+    + _UniquePep1 RatioU1 Protein1 SharedPep RatioS Protein2 UniquePep2 RatioU2 ClassificationCase1 ClassificationCase2_  
 
 **kMeans = TRUE/FALSE**  
 This parameter prints out additional lines in the output file. Each line will be referring to a protein pair, and will contain the protein accessions and the final ratios of the unique and share peptide nodes. This is useful for further analysis on MATLAB using k-means clustering.  
@@ -222,11 +222,11 @@ _These parameters are meant for experiments in which each of the sample used for
   
 **lightSpecies = TEXT**  
 Species that was labeled light. When this parameter is set, some statistics are shown in the output summary file.  
-Example: lightSpecies = Drosophila virilis  
+Example: _lightSpecies = Drosophila virilis_  
   
 **heavySpecies = TEXT**  
 Species that was labeled heavy. When this parameter is set, some statistics are shown in the output summary file.  
-Example: heavySpecies = Drosophila virilis  
+Example: _heavySpecies = Drosophila virilis_  
   
 ***
 ### Graphic options for networks exported to Cytoscape (XGMML files)  
@@ -235,12 +235,12 @@ _Color settings are encoded in hexadecimal color code following a ‘#’ symbol
 **colorsByTaxonomy = TEXT, HEX_COLOR_CODE**  
 Defines the color of the protein nodes depending to the taxonomy of the protein(s) in the node. It is a comma separated string were the first string is the scientific name of the taxonomy and the second string is the HEX_COLOR_CODE color code. If more than one taxonomy is present, it should be concatenated after a comma (see example).  
 Default value if not provided: WHITE color.  
-Example: colorsByTaxonomy = Drosophila Virilis,#ff0000,Drosophila Melanogaster,#00ff00  
+Example: _colorsByTaxonomy = Drosophila Virilis,#ff0000,Drosophila Melanogaster,#00ff00_  
 
 **colorMultiTaxonomy = HEX_COLOR_CODE**  
 Defines the color the protein nodes that contains more than one taxonomy.  
 Default value if not provided: WHITE color.  
-Example: colorMultiTaxonomy = #123456  
+Example: _colorMultiTaxonomy = #123456_  
   
 **colorAlignedPeptidesEdge = HEX_COLOR_CODE**  
 Defines the color of the edge which connects two peptide nodes that have been aligned (makeAlignments = TRUE).  
