@@ -16,7 +16,7 @@ When analyzing protein pairs, two different schemata were used:
 ### Classification schema 1:   
 + The **classification schema 1** separates out all of the possible outcomes of protein pairing, depending on having actual ratio values, mixed infinities and ratio values or all infinity values. In case of having actual ratio values in all three peptide nodes, it applies a statistical test to detect an outlier.   
   
-Classification code | Description| Is inconsistent?|
+Classification code | Description| Inconsistent case|
 :--: | :-- | :--: |
 0|	Having actual ratio values but not significantly different.|	FALSE|
 1|	All are infinities, same sign. No ratios.|	TRUE|
