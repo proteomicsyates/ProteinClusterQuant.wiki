@@ -16,28 +16,28 @@ When analyzing protein pairs, two different schemata were used:
 ### Classification schema 1:   
 + The **classification schema 1** separates out all of the possible outcomes of protein pairing, depending on having actual ratio values, mixed infinities and ratio values or all infinity values. In case of having actual ratio values in all three peptide nodes, it applies a statistical test to detect an outlier.   
   
-Classification code | Description| Is inconsistent?|
-:--: | :-- | :--: |
-0|	Having actual ratio values but not significantly different.|	FALSE|
-1|	All are infinities, same sign. No ratios.|	TRUE|
-2|	Mix of actual ratio values and infinities.|	TRUE|
-3|	One or both unique peptide nodes are significantly different.|	TRUE|
-4|	Not classified. It may have a mix of infinities (with different sign).	|FALSE|
-5|	Not classified. Some missing value (not quantified).|	FALSE|
-6|	Shared peptide node is significantly different and it may be explained by a third protein node.|	TRUE|
-7|	Shared peptide node is significantly different and it is not shared by a third protein node.|	TRUE|
+Classification code | Description|  
+:--: | :-- | 
+0|	Having actual ratio values but not significantly different.|	
+1|	All are infinities, same sign. No ratios.|	
+2|	Mix of actual ratio values and infinities.|	
+3|	One or both unique peptide nodes are significantly different.|	
+4|	Not classified. It may have a mix of infinities (with different sign).	|
+5|	Not classified. Some missing value (not quantified).|	
+6|	Shared peptide node is significantly different and it may be explained by a third protein node.|	
+7|	Shared peptide node is significantly different and it is not shared by a third protein node.|	
 
 
 ### Classification schema 2:  
 + The **classification schema 2** is based on a user-defined cutoff threshold which is applied to the differences between the peptide node ratios. Depending on which peptide nodes are significantly different, the protein pair is classified accordingly.
 
-Classification code | Description| Is inconsistent?|
-:--: | :-- | :--: |
-1	|Shared peptide node is significantly different and is not shared by other protein node.|	FALSE|
-2|	Shared peptide node is significantly different and is shared by other protein node.	|TRUE|
-3|	Unique peptide node is significantly different, or the difference between the two unique peptide nodes is larger than threshold.|	TRUE|
-4|	Both unique peptide nodes are significantly different and shared peptide node is significantly different in between.|	TRUE|
-5|	Internal error (For internal error control of the software).|	FALSE|
-6|	There is not a significant difference. Difference between unique peptide nodes is less than threshold.	|FALSE|
-7|	Not classified. There is not enough data, i.e. some of the unique peptide nodes is missing.	|TRUE|
+Classification code | Description| 
+:--: | :-- | 
+1	|Shared peptide node is significantly different and is not shared by other protein node.|	
+2|	Shared peptide node is significantly different and is shared by other protein node.	|
+3|	Unique peptide node is significantly different, or the difference between the two unique peptide nodes is larger than threshold.|	
+4|	Both unique peptide nodes are significantly different and shared peptide node is significantly different in between.|	
+5|	Internal error (For internal error control of the software).|	
+6|	There is not a significant difference. Difference between unique peptide nodes is less than threshold.	|
+7|	Not classified. There is not enough data, i.e. some of the unique peptide nodes is missing.	|
  
