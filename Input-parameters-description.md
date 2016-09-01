@@ -264,18 +264,18 @@ Any log2 ratio value higher than this value will be showed with the color define
 Default value if not provided: 10.  
   
 **colorRatioMin = HEX_COLOR_CODE**  
-This parameter defines lower color of the color gradient for the peptide nodes.
+This parameter defines lower color of the color gradient for the peptide nodes.  
 The peptides nodes will be shown with a color depending on their final peptide node ratio value and the ratio range defined by minimumRatioForColor and maximumRatioForColor.  
 Default value if not provided: "#0000ff" (BLUE).  
   
 **colorRatioMax = HEX_COLOR_CODE**  
-This parameter defines higher color of the color gradient for the peptide nodes.
+This parameter defines higher color of the color gradient for the peptide nodes.  
 The peptides nodes will be shown with a color depending on their final peptide node ratio value and the ratio range defined by minimumRatioForColor and maximumRatioForColor.  
 Default value if not provided:  '#ff0000' (RED).  
   
 **colorNonRegulatedPeptides = HEX_COLOR_CODE**  
 If provided, this parameter defines the color of the peptide nodes that result to be non significatively (up/down)-regulated.  
-#	If not provided, the peptide nodes will be colored using the color scale defined by colorRatioMin and colorRatioMax.  
+If not provided, the peptide nodes will be colored using the color scale defined by colorRatioMin and colorRatioMax.  
   
 **proteinNodeWidth = NUMERIC_VALUE**  
 This parameters defines the width of the protein nodes in the Cytoscape network view.  
