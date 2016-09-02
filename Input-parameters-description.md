@@ -266,12 +266,12 @@ Default value if not provided: 10.
 **colorRatioMin = HEX_COLOR_CODE**  
 This parameter defines lower color of the color gradient for the peptide nodes.  
 The peptides nodes will be shown with a color depending on their final peptide node ratio value and the ratio range defined by minimumRatioForColor and maximumRatioForColor.  
-Default value if not provided: "#0000ff" (BLUE).  
+Default value if not provided: "#00ffff" (CYAN).  
   
 **colorRatioMax = HEX_COLOR_CODE**  
 This parameter defines higher color of the color gradient for the peptide nodes.  
 The peptides nodes will be shown with a color depending on their final peptide node ratio value and the ratio range defined by minimumRatioForColor and maximumRatioForColor.  
-Default value if not provided:  '#ff0000' (RED).  
+Default value if not provided:  '#00ffff' (CYAN).  
   
 **colorNonRegulatedPeptides = HEX_COLOR_CODE**  
 If provided, this parameter defines the color of the peptide nodes that result to be non significatively (up/down)-regulated.  
