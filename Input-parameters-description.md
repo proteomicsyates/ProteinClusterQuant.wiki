@@ -52,6 +52,14 @@ Default value if not provided: FALSE.
 **psmsPerPeptideNodeThreshold = NUMERIC_VALUE**  
 This parameter works with the parameter 'psmsPerPeptideNodeThresholdOn' to define a minimum number of PSMs per peptide node to consider it in further analysis.  
 Default value if not provided: 0.  
+
+**replicatesPerPeptideNodeThresholdOn = TRUE/FALSE**  
+Toggle that when set TRUE, checks if there is a threshold for minimum Replicates per peptide node.  
+Default value if not provided: FALSE.  
+  
+**replicatesPerPeptideNodeThreshold = NUMERIC_VALUE**  
+This parameter works with the parameter 'replicatesPerPeptideNodeThresholdOn' to define a minimum number of Replicates per peptide node to consider it in further analysis.  
+Default value if not provided: 0. 
   
 **skipSingletons = TRUE/FALSE**  
 This parameter is only valid MS1-based quantitation data (like SILAC) and inputType = CENSUS_OUT.  
