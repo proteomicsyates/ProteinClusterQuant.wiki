@@ -3,7 +3,7 @@ ProteinClusterQuant analysis uses an input parameter file that is a text file co
 + [[Peptide node ratio calculation algorithm parameters|Analysis input parameters file description#peptide-node-ratio-calculation-algorithm-parameters]]
 + [[Protein pair analysis parameters|Analysis input parameters file description#protein pair analysis parameters]]
 + [[Peptide sequence alignment parameters|Analysis input parameters file description#peptide sequence alignment parameters]]
-+ [[Parameters to properly read in the database and assign peptides to proteins|Input parameters description#parameters-to-properly-read-in-the-database-and-assign-peptides-to-proteins]]
++ [[Parameters to properly read in the database and assign peptides to proteins|Analysis input parameters file description#parameters-to-properly-read-in-the-database-and-assign-peptides-to-proteins]]
 + [[Input files and folders parameters|Analysis input parameters file description#input files and folders parameters]]
 + [[Additional output files parameters|Analysis input parameters file description#additional output files parameters]]
 + [[Species comparison parameters|Analysis input parameters file description#species comparison parameters]]
