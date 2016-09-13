@@ -1,13 +1,13 @@
 ProteinClusterQuant analysis uses an input parameter file that is a text file containing a set of `property = value` pairs as described here:   
-+ [[Algorithm main parameters,  thresholds and filters|Input parameters description#algorithm-main-parameters-thresholds-and-filters]]   
-+ [[Peptide node ratio calculation algorithm parameters|Input parameters description#peptide-node-ratio-calculation-algorithm-parameters]]
-+ [[Protein pair analysis parameters|Input parameters description#protein pair analysis parameters]]
-+ [[Peptide sequence alignment parameters|Input parameters description#peptide sequence alignment parameters]]
++ [[Algorithm main parameters,  thresholds and filters|Analysis input parameters file description#algorithm-main-parameters-thresholds-and-filters]]   
++ [[Peptide node ratio calculation algorithm parameters|Analysis input parameters file description#peptide-node-ratio-calculation-algorithm-parameters]]
++ [[Protein pair analysis parameters|Analysis input parameters file description#protein pair analysis parameters]]
++ [[Peptide sequence alignment parameters|Analysis input parameters file description#peptide sequence alignment parameters]]
 + [[Parameters to properly read in the database and assign peptides to proteins|Input parameters description#parameters-to-properly-read-in-the-database-and-assign-peptides-to-proteins]]
-+ [[Input files and folders parameters|Input parameters description#input files and folders parameters]]
-+ [[Additional output files parameters|Input parameters description#additional output files parameters]]
-+ [[Species comparison parameters|Input parameters description#species comparison parameters]]
-+ [[Graphic options for networks exported to Cytoscape (XGMML files)|Input parameters description#graphic-options-for-networks-exported-to-cytoscape-xgmml-files]]  
++ [[Input files and folders parameters|Analysis input parameters file description#input files and folders parameters]]
++ [[Additional output files parameters|Analysis input parameters file description#additional output files parameters]]
++ [[Species comparison parameters|Analysis input parameters file description#species comparison parameters]]
++ [[Graphic options for networks exported to Cytoscape (XGMML files)|Analysis input parameters file description#graphic-options-for-networks-exported-to-cytoscape-xgmml-files]]  
   
 ***
 
