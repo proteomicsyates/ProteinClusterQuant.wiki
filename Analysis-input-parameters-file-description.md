@@ -1,4 +1,7 @@
-ProteinClusterQuant analysis uses an input parameter file that is a text file containing a set of `property = value` pairs as described here:   
+ProteinClusterQuant analysis uses an input parameter file that is a text file containing a set of `property = value` pairs as described below.  
+### An template for this input parameter file can be downloaded [here](https://raw.githubusercontent.com/proteomicsyates/ProteinClusterQuant/master/ProtClusterQuant/setup.properties).   
+
+Analysis input parameters sections:
 + [[Algorithm main parameters,  thresholds and filters|Analysis input parameters file description#algorithm-main-parameters-thresholds-and-filters]]   
 + [[Peptide node ratio calculation algorithm parameters|Analysis input parameters file description#peptide-node-ratio-calculation-algorithm-parameters]]
 + [[Protein pair analysis parameters|Analysis input parameters file description#protein pair analysis parameters]]
