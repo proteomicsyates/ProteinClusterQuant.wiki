@@ -1,5 +1,5 @@
 * [[Wiki home|Home]]
-* [[Analysis input parameters file|Analysis input parameters file description]]
+* [[Analysis mode and input parameters|Analysis mode and input parameters]]
 * [[Comparison input parameters file|Comparison input parameters file description]]
 * [[Classification schemata|Classification schemata]]
 * [[XGMML output files|XGMML files]]
