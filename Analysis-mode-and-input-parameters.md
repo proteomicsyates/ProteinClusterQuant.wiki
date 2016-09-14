@@ -1,15 +1,15 @@
 ### A template for this input parameter file can be downloaded [here](https://raw.githubusercontent.com/proteomicsyates/ProteinClusterQuant/master/ProtClusterQuant/setup.properties).   
 
 ProteinClusterQuant analysis uses an input parameter file that is a text file containing a set of `property = value` pairs as described here:    
-+ [[Algorithm main parameters,  thresholds and filters|Analysis input parameters file description#algorithm-main-parameters-thresholds-and-filters]]   
-+ [[Peptide node ratio calculation algorithm parameters|Analysis input parameters file description#peptide-node-ratio-calculation-algorithm-parameters]]
-+ [[Protein pair analysis parameters|Analysis input parameters file description#protein pair analysis parameters]]
-+ [[Peptide sequence alignment parameters|Analysis input parameters file description#peptide sequence alignment parameters]]
-+ [[Parameters to properly read in the database and assign peptides to proteins|Analysis input parameters file description#parameters-to-properly-read-in-the-database-and-assign-peptides-to-proteins]]
-+ [[Input files and folders parameters|Analysis input parameters file description#input files and folders parameters]]
-+ [[Additional output files parameters|Analysis input parameters file description#additional output files parameters]]
-+ [[Species comparison parameters|Analysis input parameters file description#species comparison parameters]]
-+ [[Graphic options for networks exported to Cytoscape (XGMML files)|Analysis input parameters file description#graphic-options-for-networks-exported-to-cytoscape-xgmml-files]]  
++ [[Algorithm main parameters,  thresholds and filters|Analysis mode and input parameters#algorithm-main-parameters-thresholds-and-filters]]   
++ [[Peptide node ratio calculation algorithm parameters|Analysis mode and input parameters#peptide-node-ratio-calculation-algorithm-parameters]]
++ [[Protein pair analysis parameters|Analysis mode and input parameters#protein pair analysis parameters]]
++ [[Peptide sequence alignment parameters|Analysis mode and input parameters#peptide sequence alignment parameters]]
++ [[Parameters to properly read in the database and assign peptides to proteins|Analysis mode and input parameters#parameters-to-properly-read-in-the-database-and-assign-peptides-to-proteins]]
++ [[Input files and folders parameters|Analysis mode and input parameters#input files and folders parameters]]
++ [[Additional output files parameters|Analysis mode and input parameters#additional output files parameters]]
++ [[Species comparison parameters|Analysis mode and input parameters#species comparison parameters]]
++ [[Graphic options for networks exported to Cytoscape (XGMML files)|Analysis mode and input parameters#graphic-options-for-networks-exported-to-cytoscape-xgmml-files]]  
   
 ***
 
