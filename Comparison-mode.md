@@ -4,6 +4,7 @@ These situations are difficult to manage when we want to know which proteins or 
 
 ![Venn diagram as output of the comparison](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/venn3.png) 
 
+## Input parameters file
 ### A template for this input parameter file can be downloaded [here](https://raw.githubusercontent.com/proteomicsyates/ProteinClusterQuant/master/ProtClusterQuant/comparison_input_file.txt).   
 
 
