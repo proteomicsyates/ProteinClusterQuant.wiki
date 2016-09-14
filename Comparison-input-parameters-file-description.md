@@ -1,9 +1,8 @@
-
 Due to different networks are constructed from different data, it is difficult to compare these networks between them, because, for example, in case of protein nodes, one protein node in network 1 can be composed by protein A, protein B and protein C because they share all their peptides, and in network 2, due to the detection of a peptide unique to protein C, we will have protein A and protein B in one single protein node and protein C in another protein node.  
 
 These situations are difficult to manage when we want to know which proteins or peptides are in common or different between two networks, and ProteinClusterQuant identify all these nodes as the same, in order to get a rough estimation of the comparison. ProteinClusterQuant comparison mode perform a comparison of different networks created by the analysis mode in order to detect which are the peptide nodes or protein nodes that are in common or are different between these networks. It basically construct a Venn diagram between the networks reporting the overlapping nodes and unique nodes.
 
-![Venn diagram as output of the comparison](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/venn.png) 
+![Venn diagram as output of the comparison](https://raw.githubusercontent.com/wiki/proteomicsyates/ProteinClusterQuant/images/venn3.png) 
 
 ### A template for this input parameter file can be downloaded [here](https://raw.githubusercontent.com/proteomicsyates/ProteinClusterQuant/master/ProtClusterQuant/comparison_input_file.txt).   
 
