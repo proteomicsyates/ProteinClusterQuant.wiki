@@ -11,7 +11,7 @@ ProteinClusterQuant software is a Java command line tool that can be run in two 
 * ### Input parameters files: 
   Depending on the execution mode a different input parameter file is needed:
     * **analysis mode**: [[AnalysisInput parameters file|Analysis input parameters file description]]
-    * **comparison mode**: [[Comparison mode|Comparison mode#input parameters file]]
+    * **comparison mode**: [[input file for comparison mode|Comparison mode#input parameters file]]
 
 * ### [[Classification schemata|Classification schemata]]
 
