@@ -17,9 +17,9 @@ ProteinClusterQuant analysis uses an input parameter file that is a text file co
 
 **inputType = FILE_TYPE**  
 This parameter takes into consideration the type/format of data for input into the program. The possible values for the file type are:
-* CENSUS_CHRO - for data that was acquired based on isobaric isotopologue labeling of peptides
-* CENSUS_OUT - from ip2 for data that was acquired in silac format.
-* SEPARATED_VALUES - tab delimited data file containing the following columns:
+* _CENSUS_CHRO_ - for data that was acquired based on isobaric isotopologue labeling of peptides
+* _CENSUS_OUT_ - from ip2 for data that was acquired in silac format.
+* _SEPARATED_VALUES_ - tab delimited data file containing the following columns:
     + Column 1: PSM identifier
     + Column 2: peptide sequence
     + Column 3: ratio value (**not log values!!**).
