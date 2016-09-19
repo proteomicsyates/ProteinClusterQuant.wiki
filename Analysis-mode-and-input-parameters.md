@@ -34,6 +34,11 @@ Default value if not provided: TRUE
 In case the toggle is set to TRUE protein nodes of individual proteins that are connected to exactly the same peptide nodes are collapsed into one single protein node. It reduces protein node redundancies in a connected component.  
 Default value if not provided: TRUE   
   
+**removeFilteredNodes = TRUE/FALSE**
+In case this toggle is set to TRUE and some filters are applied, if some peptide node is filtered-out, it will be removed from the network, and therefore the network will be rearranged accordingly.  
+In case of being set to FALSE, filtered-out nodes will remain in the output Cytoscape networks (.XGMML files), but they will be color in gray.  
+In any case, filtered-out nodes will not be considered for the ratio integration algorithm or for the classification schemata.  
+  
 **onlyOneSpectrumPerChromatographicPeakAndPerSaltStep = TRUE/FALSE**  
 This parameter is only valid MS1-based quantitation data (like SILAC) and inputType = CENSUS_OUT.  
 When this parameter is set TRUE, it means that that only the best PSM will be taken from each chromatographic peak and salt step irrespective whether the quantification was done based on the heavy or the light peak that was identified. It prevents that a chromatographic pair gets included in the calculations twice because it was identified in light as well as in heavy. Note that using DTASelect the parameter -t 1 should be used prior to quantification and use of PCQ.  
