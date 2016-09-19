@@ -43,7 +43,7 @@ Toggle that when set to TRUE a minimum amount of ions per peptide node is requir
 Default value if not provided: FALSE.  
 
 **ionsPerPeptideNodeThreshold = NUMERIC_VALUE**  
-This parameter works with the parameter \u201CionsPerPeptideNodeThresholdOn\u201D to set the minimum amount of ions per peptide node to consider it in further analysis.  
+This parameter works with the parameter _ionsPerPeptideNodeThresholdOn_ to set the minimum amount of ions per peptide node to consider it in further analysis.  
 This filter is only applied if fileType = CENSUS_CHRO, that is, for data acquired based on isobaric isotopologue labeling of peptides.  
 Default value if not provided: 0.  
 
@@ -104,12 +104,12 @@ Default value if not provided: 2.
 
 **iglewiczHoaglinTest = NUMERIC_VALUE**  
 This parameter sets the value for the Iglewicz-Hoaglin test. Usually 3.5 is considered a standard threshold value. This is a test applied in the protein pair analsysis to check if there are any peptide node outliers in each protein pair.  If the results from this test equal or is greater than the value of the variable, it will be considered an outlier in the protein pair analysis.  
-The value calculated for this test is, giving a protein pair and testing the peptide node with ratio xi, the result of the test is calculated as Mi=0.6745(xi\u2212x~)/MAD where x~ is the median of the population and MAD is the median absolute deviation of the population, considering the population all the individual PSM-level ratios in the rest of the peptide nodes of the protein pair.  
+The value calculated for this test is, giving a protein pair and testing the peptide node with ratio xi, the result of the test is calculated as Mi=0.6745(xi-x~)/MAD where x~ is the median of the population and MAD is the median absolute deviation of the population, considering the population all the individual PSM-level ratios in the rest of the peptide nodes of the protein pair.  
 Default value if not provided: 3.5  
 This parameter is ignored if significantProteinPairAnalysis = FALSE.  
   
 **uniquePepOnly = TRUE/FALSE**  
-This parameter, when set to TRUE, directs PCQ to compile protein pairs with peptide nodes that are unique within a connected component. When set to FALSE a \u201Cprotein pair centric\u201D view is applied meaning that protein pairs are assembled independent of whether a peptide node for a protein pair is unique within the connected component.  
+This parameter, when set to TRUE, directs PCQ to compile protein pairs with peptide nodes that are unique within a connected component. When set to FALSE a 'protein pair centric' view is applied meaning that protein pairs are assembled independent of whether a peptide node for a protein pair is unique within the connected component.  
 Default value if not provided: TRUE.  
 
 ### Peptide sequence alignment parameters
@@ -170,7 +170,7 @@ Full path in which a FASTA database file is located
 
 **inputFilePath = FILEPATH**   
 Full path of the folder in which all the input files are located.   
-Default value if not provided: the system user\u2019s home folder.   
+Default value if not provided: the system user's home folder.   
 Example: _inputFilePath = C:\\Users\\Salva\\Desktop\\data\\PINT projects\\Fibulin\\LacZ_  
 
 **inputFiles = EXP_NAME[FILE_NAME1, FILE_NAME2, ...] | EXP2_NAME[FILE_NAME4, FILE_NAME5, ...]**  
@@ -186,7 +186,7 @@ Examples:
 **uniprotReleasesFolder = FILEPATH**  
 This parameter points to the folder where the UniProt annotations are going to be automatically stored in the machine were PCQ runs. UniProt annotations are retrieved from the latest version of UniProtKB in order to associate gene names, taxonomies, etc... that may not be available in the protein description line provided in the input files.  
 This process may take some time and some disk space, depending on the dataset size. However, once the annotations are locally stored, PCQ will retrieve the annotations from the local resource, taking just a few seconds.  
-Default value if not provided: the system user\u2019s home directory.  
+Default value if not provided: the system user's home directory.  
 Example: _uniprotReleasesFolder = C:\\Users\\Salva\\Desktop\\tmp\\uniprotKB_  
   
 **uniprotVersion = FORMATED_DATE**  
@@ -196,7 +196,7 @@ Example: _uniprotVersion = 2016_07_
   
 **outputFilePath = FILEPATH**  
 This parameter points to the folder in which all output files will be generated on computer.  
-Default value if not provided: system user\u2019s home folder.  
+Default value if not provided: system user's home folder.  
 Example: _outputFilePath = C:\\Users\\Salva\\Desktop\\data\\Fibulin\\LacZ\\quant_  
 
 **outputPrefix = TEXT**  
