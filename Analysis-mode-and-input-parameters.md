@@ -107,11 +107,16 @@ This parameter dictates the threshold of the fold chance (log2 value as input) i
 This parameters is ignored if applyClassificationsByProteinPairs = FALSE.  
 Default value if not provided: 2.  
 
+**statisticalTestForProteinPairApplied = TRUE/FALSE**  
+If this parameter is set to TRUE, a Iglewicz-Hoaglin statistical test is applied for detecting outliers in a protein pair analysis.  
+This test will only be performed when having enough measurements (10 individual ratios) in the protein pair.  
+Default value if not provided: FALSE  
+     
 **iglewiczHoaglinTest = NUMERIC_VALUE**  
-This parameter sets the value for the Iglewicz-Hoaglin test. Usually 3.5 is considered a standard threshold value. This is a test applied in the protein pair analsysis to check if there are any peptide node outliers in each protein pair.  If the results from this test equal or is greater than the value of the variable, it will be considered an outlier in the protein pair analysis.  
+This parameter sets the value for the Iglewicz-Hoaglin test. Usually 3.5 is considered a standard threshold value. This is a test applied in the protein pair analsysis to check if there are any peptide node outliers in each protein pair when is enabled in the previous parameter.  If the results from this test equal or is greater than the value of the variable, it will be considered an outlier in the protein pair analysis.  
 The value calculated for this test is, giving a protein pair and testing the peptide node with ratio xi, the result of the test is calculated as Mi=0.6745(xi-x~)/MAD where x~ is the median of the population and MAD is the median absolute deviation of the population, considering the population all the individual PSM-level ratios in the rest of the peptide nodes of the protein pair.  
 Default value if not provided: 3.5  
-This parameter is ignored if significantProteinPairAnalysis = FALSE.  
+This parameter is ignored if significantProteinPairAnalysis = FALSE or if statisticalTestForProteinPairApplied = FALSE.  
   
 **uniquePepOnly = TRUE/FALSE**  
 This parameter, when set to TRUE, directs PCQ to compile protein pairs with peptide nodes that are unique within a connected component. When set to FALSE a 'protein pair centric' view is applied meaning that protein pairs are assembled independent of whether a peptide node for a protein pair is unique within the connected component.  
@@ -215,23 +220,6 @@ This parameter is required.
 Example: _outputSuffix = 3PSMsPerPeptideNode_NoSingletons_  
   
 ***
-### Additional output files parameters
-
-**generateMiscellaneousFiles = TRUE/FALSE**  
-If set to TRUE, additional output files will be generated as:  
-* **prefix_kmeans_suffix.txt**: file in which for each Protein Pair it has a new line containing:  
-    + _ClassificationCase1, Protein1_ACC(s), Protein2_ACC(s), UniqueRatio1(U1), SharedRatio(S), UniqueRatio(U2)_  
-* **prefix_proteinPairs_suffix.txt**: file containing a line per protein pair, describing the classification cases as:  
-    + _UniquePep1 RatioU1 Protein1 SharedPep RatioS Protein2 UniquePep2 RatioU2 ClassificationCase1 ClassificationCase2_  
-
-**kMeans = TRUE/FALSE**  
-This parameter prints out additional lines in the output file. Each line will be referring to a protein pair, and will contain the protein accessions and the final ratios of the unique and share peptide nodes. This is useful for further analysis on MATLAB using k-means clustering.  
-Default value if not provided: TRUE.  
-  
-**printOnlyFirstGene= TRUE/FALSE**  
-When this is set to TRUE, the program prints only the first gene when collapsing several proteins.  This is applicable to the output files, but it is particularly useful for the tooltip on the proteins in the Cytoscape network visualization in order to avoid over-crowded tooltip text boxes.  
-
-***
 ### Species comparison parameters
 _These parameters are meant for experiments in which each of the sample used for relative quantification may be from a different species.  If two different species have been labelled heavy and light, respectively, these parameters will allow the program to estimate the number of incorrect quantifications. Needs to match with the scientific annotation of the species in Uniprot._  
   
@@ -246,6 +234,9 @@ Example: _heavySpecies = Drosophila virilis_
 ***
 ### Graphic options for networks exported to Cytoscape (XGMML files)  
 _Color settings are encoded in hexadecimal color code following a ‘#’ symbol_
+   
+**printOnlyFirstGene= TRUE/FALSE**  
+When this is set to TRUE, the program prints only the first gene when collapsing several proteins.  This is applicable to the output files, but it is particularly useful for the tooltip on the proteins in the Cytoscape network visualization in order to avoid over-crowded tooltip text boxes.  
   
 **colorsByTaxonomy = TEXT, HEX_COLOR_CODE**  
 Defines the color of the protein nodes depending to the taxonomy of the protein(s) in the node. It is a comma separated string were the first string is the scientific name of the taxonomy and the second string is the HEX_COLOR_CODE color code. If more than one taxonomy is present, it should be concatenated after a comma (see example).  
