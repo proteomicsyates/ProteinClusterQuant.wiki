@@ -25,7 +25,10 @@ This parameter takes into consideration the type/format of data for input into t
     + Column 3: ratio value (**not log values!!**).
     + Column 4: ratio weight. This value can be any value measuring the quality of the ratio measurement. For example, for iTRAQ ratios, it could be the intensity of the higher peak contributing to the ratio; for SILAC it could be a measurement of the MS1 area divided by the fitting curve quality.
     + Column 5: protein accession [OPTIONAL]. This column can be avoided if a fasta file is provided with the 'fasta_file' parameter.
-
+  
+**ignorePTMs = TRUE/FALSE**  
+In case this toggle is set to TRUE, peptides modified and not modified will be considered as the same peptide. Otherwise, they will be considered as different and therefore, they will be displayed in different nodes.  
+  
 **collapseIndistinguishablePeptides = TRUE/FALSE**  
 In case the toggle is set to TRUE peptide nodes of individual peptides that are connected to exactly the same protein nodes are collapsed into one single peptide node.  It reduces peptide node redundancies in connected components.  
 Default value if not provided: TRUE  
