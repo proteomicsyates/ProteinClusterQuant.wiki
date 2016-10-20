@@ -5,7 +5,7 @@ ProteinClusterQuant analysis uses an input parameter file that is a text file co
 + [[Peptide node ratio calculation algorithm parameters|Analysis mode and input parameters#peptide-node-ratio-calculation-algorithm-parameters]]
 + [[Protein pair analysis parameters|Analysis mode and input parameters#protein pair analysis parameters]]
 + [[Peptide sequence alignment parameters|Analysis mode and input parameters#peptide sequence alignment parameters]]
-+ [[Parameters to properly read in the database and assign peptides to proteins|Analysis mode and input parameters#parameters-to-properly-read-in-the-database-and-assign-peptides-to-proteins]]
++ [[Parameters to properly read in the database and assign peptides to proteins|Analysis mode and input parameters#parameters-to-properly-read-in-the-database-and-asfoldsign-peptides-to-proteins]]
 + [[Input files and folders parameters|Analysis mode and input parameters#input files and folders parameters]]
 + [[Additional output files parameters|Analysis mode and input parameters#additional output files parameters]]
 + [[Species comparison parameters|Analysis mode and input parameters#species comparison parameters]]
@@ -106,7 +106,7 @@ If this parameter is set to TRUE, the protein pair analysis is performed. If is 
 Default value if not provided: FALSE.  
 
 **thresholdForSignificance = NUMERIC_VALUE**  
-This parameter dictates the threshold of the fold chance (log2 value as input) in determining significantly regulated or not in the protein pair analysis.  This parameter is for marking significance and the higher the value, the larger the difference in ratios of peptides or proteins required to be considered significantly regulated.  
+This parameter dictates the threshold of the fold chance (not as log2 value) in determining significantly regulated or not in the protein pair analysis.  This parameter is for marking significance and the higher the value, the larger the difference in ratios of peptides or proteins required to be considered significantly regulated.  
 This parameters is ignored if applyClassificationsByProteinPairs = FALSE.  
 Default value if not provided: 2.  
 
