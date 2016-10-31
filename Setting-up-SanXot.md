@@ -25,7 +25,7 @@ Then, go to the folder where the SanXot scripts are and type:
 ```
 python klibrate.py
 ```
-If you get the following message:
+If you get the following message, you need to install **matplotlib**:
 ```
 Traceback (most recent call last):
   File "klibrate.py", line 4, in <module>
@@ -34,7 +34,7 @@ Traceback (most recent call last):
     from numpy import *
 ImportError: No module named numpy
 ```
-you should install some dependencies:
+Type:
 ```
  pip install matplotlib
 ```    
@@ -42,7 +42,34 @@ If you have python 2.7 and 3.5 installed in the same machine, you may instead ne
 ```
 pip2.7 install matplotlib
 ```
-
+If you get the following message, you need to install **Tkinter**:
+```
+/usr/lib64/python2.7/site-packages/matplotlib/font_manager.py:273: UserWarning: Matplotlib is building the font cache using fc-list. This may take a moment.
+  warnings.warn('Matplotlib is building the font cache using fc-list. This may take a moment.')
+Traceback (most recent call last):
+  File "klibrate.py", line 4, in <module>
+    import stats
+  File "/home/salvador/PCQ/SanXot/stats.py", line 8, in <module>
+    from pylab import *
+  File "/usr/lib64/python2.7/site-packages/pylab.py", line 1, in <module>
+    from matplotlib.pylab import *
+  File "/usr/lib64/python2.7/site-packages/matplotlib/pylab.py", line 274, in <module>
+    from matplotlib.pyplot import *
+  File "/usr/lib64/python2.7/site-packages/matplotlib/pyplot.py", line 114, in <module>
+    _backend_mod, new_figure_manager, draw_if_interactive, _show = pylab_setup()
+  File "/usr/lib64/python2.7/site-packages/matplotlib/backends/__init__.py", line 32, in pylab_setup
+    globals(),locals(),[backend_name],0)
+  File "/usr/lib64/python2.7/site-packages/matplotlib/backends/backend_tkagg.py", line 6, in <module>
+    from matplotlib.externals.six.moves import tkinter as Tk
+  File "/usr/lib64/python2.7/site-packages/matplotlib/externals/six.py", line 199, in load_module
+    mod = mod._resolve()
+  File "/usr/lib64/python2.7/site-packages/matplotlib/externals/six.py", line 113, in _resolve
+    return _import_module(self.mod)
+  File "/usr/lib64/python2.7/site-packages/matplotlib/externals/six.py", line 80, in _import_module
+    __import__(name)
+ImportError: No module named Tkinter
+```
+Type:  
 ```
 yum install tkinter
 ```
