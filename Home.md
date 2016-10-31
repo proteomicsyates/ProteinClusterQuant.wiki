@@ -17,5 +17,7 @@ ProteinClusterQuant software is a Java command line tool that can be run in two 
 
 * ### [[XGMML output files|XGMML files]]
 
+* ### [[Setting up SanXot with PCQ|Setting up SanXot]]
+
 
 
