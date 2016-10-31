@@ -105,3 +105,12 @@ peptide data to protein data), while determining the variance between them.
 ...
 ...
 ```
+Try to run PCQ with SanXot enabled.  
+If you get this runtime exception, you may have to login with the X enabled:
+```
+no display name and no $DISPLAY environment variable
+```
+So, to enable them:
+```
+ssh -X "your_login"
+```
