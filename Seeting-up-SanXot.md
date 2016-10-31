@@ -1,0 +1,3 @@
+SanXot scripts can optionally be used in ProteinClusterQuant in order to aggregate all the individual quantitative measurements, from PSMs (from isotopologues ions in case of isotopologue quantitation) to peptide nodes and also aggregating the different technical and/or biological replicates values.  
+A weighted average is performed over each level in which the weight is inversely proportional to the variance of the values.  
+In order to do this, PCQ needs some scripts developed by the Jesús Vázquez Cobos Proteomics Laboratory, CNIC, Spain. These scripts, available under request,  
