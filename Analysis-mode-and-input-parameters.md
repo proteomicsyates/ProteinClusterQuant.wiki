@@ -88,6 +88,10 @@ Minimal parameters needed to perform the quantitative analysis within the protei
 The parameter toggles whether PCQ does analyze the relative amount of each peptide node. If the parameter is set to FALSE, no ratio calculation will be performed and no ratio value per peptide node will be indicated in the results. However it allows the user to assemble the protein-peptide network.  
 Default value if not provided: FALSE.  
   
+**sanxotPath = FOLDERPATH**  
+If performRatioIntegration is enabled, SanXot scripts will be used in order to calculate the final peptide node ratios.  
+SanXot scripts are available under request to the Jesús Vázquez Cobos proteomics group at the CNIC, Spain.    
+   
 **outliersRemovalFDR = NUMERIC_VALUE**  
 At each level of quantitative data integration (for example from PSM to peptide) outlier values are removed in case they are below a specified FDR. It allows to remove measurement values that are a result of an error of measurement.
 In case no numeric value is specified, the removal of outliers will not be performed.  
