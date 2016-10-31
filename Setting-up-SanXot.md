@@ -77,3 +77,29 @@ or
 ```
 apt-get install python-tk
 ```
+If you get the following message, you should install **scipy**:  
+```
+Traceback (most recent call last):
+  File "klibrate.py", line 4, in <module>
+    import stats
+  File "/home/salvador/PCQ/SanXot/stats.py", line 9, in <module>
+    from scipy.stats import norm
+ImportError: No module named scipy.stats
+```
+Type:
+```
+ pip install scipy
+```    
+If you have python 2.7 and 3.5 installed in the same machine, you may instead need to use the command:
+```
+pip2.7 install scipy
+```
+If you get the following message, means that everything is properly setup: 
+```
+SanXoT v1.19 is a program made in the Jesus Vazquez Cardiovascular Proteomics
+Lab at Centro Nacional de Investigaciones Cardiovasculares, used to perform
+integration of experimental data to a higher level (such as integration from
+peptide data to protein data), while determining the variance between them.
+...
+...
+```
