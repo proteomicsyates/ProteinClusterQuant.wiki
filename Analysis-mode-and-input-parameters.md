@@ -101,7 +101,7 @@ Examples: outliersRemovalFDR = 0.01
 This parameters refers to a threshold applied in the final ratio of the peptide node calculated after the ratio integration algorithm. The algorithm will report a FDR associated to each final peptide node ratio, and this threshold will determine if the peptide node is considered as significantly changing.  
 If this parameter is set, some statistics about the number of significantly regulated peptide nodes will be available in the summary file and an additional network file (XGMML) will be create containing the cluster that contains at least one peptide node with a FDR under the threshold.  
 If not provided, no statistics and additional network file is created.  
-Example: _significantFDRThreshold = 0.05  _
+Example: significantFDRThreshold = 0.05  
   
 ***
 ### Protein pair analysis parameters  
