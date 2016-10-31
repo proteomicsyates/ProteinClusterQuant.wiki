@@ -95,8 +95,8 @@ SanXot scripts are available under request to the [Jesús Vázquez Cobos proteom
 **outliersRemovalFDR = NUMERIC_VALUE**  
 At each level of quantitative data integration (for example from PSM to peptide) outlier values are removed in case they are below a specified FDR. It allows to remove measurement values that are a result of an error of measurement.
 In case no numeric value is specified, the removal of outliers will not be performed.  
-Examples: _outliersRemovalFDR = 0.01  _
-
+Examples: outliersRemovalFDR = 0.01  
+  
 **significantFDRThreshold = NUMERIC_VALUE**  
 This parameters refers to a threshold applied in the final ratio of the peptide node calculated after the ratio integration algorithm. The algorithm will report a FDR associated to each final peptide node ratio, and this threshold will determine if the peptide node is considered as significantly changing.  
 If this parameter is set, some statistics about the number of significantly regulated peptide nodes will be available in the summary file and an additional network file (XGMML) will be create containing the cluster that contains at least one peptide node with a FDR under the threshold.  
