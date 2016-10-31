@@ -90,7 +90,7 @@ Default value if not provided: FALSE.
   
 **sanxotPath = FOLDERPATH**  
 If performRatioIntegration is enabled, SanXot scripts will be used in order to calculate the final peptide node ratios.  
-SanXot scripts are available under request to the Jesús Vázquez Cobos proteomics group at the CNIC, Spain.    
+SanXot scripts are available under request to the [Jesús Vázquez Cobos proteomics group at the CNIC](https://www.cnic.es/en/investigacion/cardiovascular-proteomics), Spain.    
    
 **outliersRemovalFDR = NUMERIC_VALUE**  
 At each level of quantitative data integration (for example from PSM to peptide) outlier values are removed in case they are below a specified FDR. It allows to remove measurement values that are a result of an error of measurement.
