@@ -3,3 +3,4 @@
 * [[Comparison mode|Comparison mode]]
 * [[Classification schema|Classification schema]]
 * [[XGMML output files|XGMML files]]
+* [[Setting up SanXot with PCQ|Setting up SanXot]]
