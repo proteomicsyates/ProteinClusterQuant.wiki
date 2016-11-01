@@ -115,3 +115,5 @@ So, to enable them:
 ssh -X "your_login"
 ```
 or go to [here](http://tldp.org/HOWTO/XDMCP-HOWTO/ssh.html) for more information.
+
+(if you are connecting to a Linux machine from a Windows machine, you may need to use [Xming](https://sourceforge.net/projects/xming/))
