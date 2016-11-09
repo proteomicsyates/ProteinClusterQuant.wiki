@@ -2,7 +2,7 @@ There are two options for ratio calculation in ProteinClusterQuant that are conf
 If that property is set to FALSE, or it is not found, the final peptide node ratios will be calculated as an Ion Count ratio (Rc) (see publication for more details) in case of isobaric isotopologues, or as the average of the individual quantitative ratios in case of any other quantitation technique.  
 If that property is set to TRUE, PCQ will use **SanXot ** in order to aggregate all the individual quantitative measurements, from PSMs (or from isotopologue ions in case of isotopologue quantitation) to peptide nodes, including the aggregation of the different technical and/or biological replicates. With this method, a weighted average is performed over each level in which the weight is inversely proportional to the variance of the values.  
   
-**A copy of Windows executable files of SanXoT software package is available on request at **jvazquez **at **cnic.es**. ([Jesús Vázquez Cobos Proteomics Laboratory, CNIC, Spain](https://www.cnic.es/en/investigacion/cardiovascular-proteomics)).** 
+**A copy of Windows executable files of SanXoT software package is available on request at *jvazquez* at *cnic.es*. ([Jesús Vázquez Cobos Proteomics Laboratory, CNIC, Spain](https://www.cnic.es/en/investigacion/cardiovascular-proteomics)).** 
    
 **Note:** _SanXot windows executables have been tested successfully under Windows 7. However, there was some issues to running them under Windows 8 or up._
   
@@ -18,4 +18,4 @@ Here we show how to setup SanXot in the PCQ analysis software:
     * outliersRemovalFDR = 0.01  
     * significantFDRThreshold = 0.05  
   
-**Note 2:** _For running SanXot under a different platform you will need a compatible version of SanXot software, which may not be available for now (contact **jvazquez **at **cnic.es** in any case)._
+**Note 2:** _For running SanXot under a different platform you will need a compatible version of SanXot software, which may not be available for now (contact *jvazquez* at *cnic.es* in any case)._
