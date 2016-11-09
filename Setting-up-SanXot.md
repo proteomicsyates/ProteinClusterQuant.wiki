@@ -4,15 +4,18 @@ If that property is set to TRUE, PCQ will use **SanXot ** in order to aggregate 
   
 **A copy of Windows executable files of SanXoT software package is available on request at **jvazquez **at **cnic.es**. ([Jesús Vázquez Cobos Proteomics Laboratory, CNIC, Spain](https://www.cnic.es/en/investigacion/cardiovascular-proteomics)).** 
    
+**Note:** _SanXot windows executables have been tested successfully under Windows 7. However, there was some issues to running them under Windows 8 or up._
+  
 For more information about this method go to: [Mol Cell Proteomics. 2011 Jan;10(1):M110.003335. doi: 10.1074/mcp.M110.003335. Epub 2010 Aug 31.](http://www.ncbi.nlm.nih.gov/pubmed/20807836)  
    
 Here we show how to setup SanXot in the PCQ analysis software:  
   
 1. Once you have got the Windows executables, save them into a folder in the computer you are going to run PCQ, for example at 'c:\Users\myuser\SanXot'.
-2. In the analysis [[input parameter file|Analysis-mode-and-input-parameters#a-template-for-this-input-parameter-file-can-be-downloaded-here]], you may specify the following parameters as:
+2. Which files should you have? You should have three 'exe' files: _sanxot.exe_, _sanxotsieve.exe_ and _klibrate.exe_. Additionally you should have some dependency libraries.  
+3. In the analysis [[input parameter file|Analysis-mode-and-input-parameters#a-template-for-this-input-parameter-file-can-be-downloaded-here]], you may specify the following parameters as:
     * performRatioIntegration = TRUE    
     * sanxotPath = c:\Users\myuser\SanXot  
     * outliersRemovalFDR = 0.01  
     * significantFDRThreshold = 0.05  
-
-For running SanXot under a different platform you will need a compatible version of SanXot software, which may not be available for now (contact **jvazquez **at **cnic.es** in any case).
+  
+**Note 2:** _For running SanXot under a different platform you will need a compatible version of SanXot software, which may not be available for now (contact **jvazquez **at **cnic.es** in any case)._
