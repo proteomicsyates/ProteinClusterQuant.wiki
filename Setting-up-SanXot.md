@@ -18,4 +18,4 @@ Here we show how to setup SanXot in the PCQ analysis software:
     * outliersRemovalFDR = 0.01  
     * significantFDRThreshold = 0.05  
   
-**Note 2:** _For running SanXot under a different platform you will need a compatible version of SanXot software, which may not be available for now (contact *jvazquez* at *cnic.es* in any case)._
+**Note 2:** _For running SanXot under a different platform you will need a compatible version of SanXot software, which may not be available for now (contact **jvazquez** at **cnic.es** in any case)._
