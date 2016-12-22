@@ -172,10 +172,15 @@ This parameter allows the user to select how many missed cleavages were allowed 
 Default value if not provided: 0.  
 Example: _missedCleavages = 2_  
   
+**semiCleavage = TRUE/FALSE**  
+This parameter allows the user to allow semi cleavaged peptides or not.  
+Default value if not provided: FALSE  
+Example: _semiCleavage = TRUE_  
+  
 **discardDecoys = TEXT**  
 Regular expression for discarding decoys from input files.  
 If empty or not provided, no decoys will be discarded from input files.  
-Example: _discardDecoys = Reverse__  
+Example: _discardDecoys = Reverse_  
 
 **ignoreNotFoundPeptidesInDB = TRUE/FALSE**  
 If this parameter is set to TRUE, PCQ will check that all the peptides provided in the input files are found in the FASTA file (if provided). This is useful in order to check that the fasta in-silico digestion parameters are set correctly as well as in order to ensure that the correct database is being used.  
