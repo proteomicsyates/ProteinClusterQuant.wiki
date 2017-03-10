@@ -1,4 +1,4 @@
-### A template for this input parameter file can be downloaded [here](https://raw.githubusercontent.com/proteomicsyates/ProteinClusterQuant/master/ProtClusterQuant/setup.properties).   
+### A template for this input parameter file can be downloaded [here](https://github.com/proteomicsyates/ProteinClusterQuant/raw/master/setup.properties).   
 
 ProteinClusterQuant analysis uses an input parameter file that is a text file containing a set of `property = value` pairs as described here:    
 + [[Algorithm main parameters,  thresholds and filters|Analysis mode and input parameters#algorithm-main-parameters-thresholds-and-filters]]   
