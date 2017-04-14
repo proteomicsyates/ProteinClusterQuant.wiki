@@ -348,19 +348,20 @@ You can specify as many triplets as you want (no separation character):  _[tri,p
    
 **Example 1**:
       Consider the following part of one Uniprot XML:  
-`<dbReference type="Proteomes" id="UP000002282">`  
-    `<property type="component" value="Unassembled WGS sequence"/>`  
-`</dbReference>`  
-`<dbReference type="GO" id="GO:0005739">`  
-`   <property type="term" value="C:mitochondrion"/>`  
-`   <property type="evidence" value="ECO:0000501"/>`  
-`   <property type="project" value="UniProtKB-SubCell"/>`  
-`</dbReference>`  
-`<dbReference type="GO" id="GO:0005524">`  
-`   <property type="term" value="F:ATP binding"/>`  
-`   <property type="evidence" value="ECO:0000501"/>`  
-`   <property type="project" value="UniProtKB-KW"/>`  
-`</dbReference>`  
+        
+    <dbReference type="Proteomes" id="UP000002282">
+       <property type="component" value="Unassembled WGS sequence"/>  
+    </dbReference>  
+    <dbReference type="GO" id="GO:0005739">  
+       <property type="term" value="C:mitochondrion"/>  
+       <property type="evidence" value="ECO:0000501"/>  
+       <property type="project" value="UniProtKB-SubCell"/>  
+    </dbReference>  
+    <dbReference type="GO" id="GO:0005524">  
+       <property type="term" value="F:ATP binding"/>  
+       <property type="evidence" value="ECO:0000501"/>  
+       <property type="project" value="UniProtKB-KW"/>  
+    </dbReference>  
   
 You may be interested on including all the GO term names for your proteins, so you want a new column that for this particular protein will have the value:  _"C:mitochondrion, F:ATP binding"_  
   
@@ -370,7 +371,7 @@ In order to tell to PCQ to retrieve those annotations you will have to write a t
 * **COLUMNNAME**: GO_Term_Name  
   
 So it would be:  
-**uniprot_xpath** = [dbReference$type=GO, property$value, GO_Term_Name]
+**uniprot_xpath**  = [dbReference$type=GO, property$value, GO_Term_Name]
   
 Note that the first XPATH indicates the element you are using to filter the annotations, saying that you want all '_dbReference_' elements having an attribute '_type_' equals to "_GO_". The second SUB_XPATH indicates the xpath starting on '_dbReference_' element, for the data to retrieve so that you want the attribute '_value_' of the subelement '_property_' of the element '_dbReference_'.  
   
@@ -378,11 +379,11 @@ Note that the first XPATH indicates the element you are using to filter the anno
 **Example 2**:
       Consider the following part of one Uniprot XML:
   
-`<comment type="subcellular location">`  
-      `<subcellularLocation>`  
-         `<location evidence="1">Mitochondrion</location>`  
-      `</subcellularLocation>`  
-`</comment>`  
+    <comment type="subcellular location">`  
+        <subcellularLocation>`  
+            <location evidence="1">Mitochondrion</location>`  
+        </subcellularLocation>`  
+    </comment>`  
   
 You may be interested on including all the subcellular locations of your proteins, so you want a new column that for this particular protein will have the value:  "_Mitochondrion_"  
   
