@@ -55,3 +55,5 @@ uniquePeptide | Boolean | | Whether the peptide is unique (is connected only to 
 uniquePeptideNode | Boolean | | Whether the peptide node is unique (is connected only to *one* protein node) or not|
 Variance | Decimal | | Calculated variance associated with the peptide node ratio. A lower variance means a more reliable ratio.  | 
 Weight	| Decimal | | Calculated weight associated with the peptide node ratio. A higher weight means a more reliable ratio.| 
+
+Additionally, you can include new columns for annotations from UniprotKB with the option 'uniprot_xpath' in the input parameters file. Those annotations will be then searchable in Cytoscape. See input parameters file for more information. 
