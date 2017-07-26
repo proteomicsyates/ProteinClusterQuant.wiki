@@ -27,9 +27,9 @@ This parameter takes into consideration the type/format of data for input into t
     + Column 5: protein accession [OPTIONAL]. This column can be avoided if a fasta file is provided with the 'fasta_file' parameter.
 
 **quantChannels = LIGHT/HEAVY**
-In case of having input files containing more than 2 channels (Light over Heavy), you should specify here which ones you want to use for getting the ratios of the analysis  
-The format is a ratio of supported labels (separating them by '/')  
-Possible values of labels are: LIGHT, HEAVY, MEDIUM, TMT_6PLEX_126, TMT_6PLEX_127, TMT_6PLEX_128, TMT_6PLEX_129, TMT_6PLEX_130, TMT_6PLEX_131, N14, N15  
+In case of having input files containing more than 2 channels (Light over Heavy), you should specify here which ones you want to use for getting the ratios of the analysis.  
+The format is a ratio of supported labels (separating them by '/').  
+Possible values of labels are: *LIGHT, HEAVY, MEDIUM, TMT_6PLEX_126, TMT_6PLEX_127, TMT_6PLEX_128, TMT_6PLEX_129, TMT_6PLEX_130, TMT_6PLEX_131, N14, N15.*  
 Default value if not provided: LIGHT/HEAVY  
   
 **ignorePTMs = TRUE/FALSE**  
@@ -39,15 +39,6 @@ In case this toggle is set to TRUE, peptides modified and not modified will be c
 In case the toggle is set to TRUE peptide nodes of individual peptides that are connected to exactly the same protein nodes are collapsed into one single peptide node.  It reduces peptide node redundancies in connected components.  
 Default value if not provided: TRUE  
    
-**collapsePeptidesBySites = TEXT, TEXT, ...**  
-In case of having site specific quantitative data (such as _molecular painting_ experiments), you can specify here in which aminoacid(s) you get the ratios for, and therefore PCQ will perform differently 2 things:  
-* PCQ will parse isobaric isotopologues ratios accordingly to the sites (discarding isobaric ratios from ions that do not exclusively contribute to the site specificity of the quantitation).  
-* PCQ will collapse peptide nodes by sites in proteins. So different peptides that cover the same site of the same proteins, are collapsed together.  
-
-The values of this property is a comma separated list of aminoacid letters, or just one aminacid letter if the quantitation has only been performed in one particular aminoacid.  
-This property will be ignored if collapseIndistinguishablePeptides is FALSE.  
-If this property is not present or is empty, the peptides will be collapsed by how are they shared with proteins if _collapseIndistinguishablePeptides_ is TRUE. Otherwise there will not be collapsing.  
-  
 **collapseIndistinguishableProteins = TRUE/FALSE**  
 In case the toggle is set to TRUE protein nodes of individual proteins that are connected to exactly the same peptide nodes are collapsed into one single protein node. It reduces protein node redundancies in a connected component.  
 Default value if not provided: TRUE   
