@@ -26,7 +26,11 @@ This parameter takes into consideration the type/format of data for input into t
     + Column 4: ratio weight. This value can be any value measuring the quality of the ratio measurement. For example, for iTRAQ ratios, it could be the intensity of the higher peak contributing to the ratio; for SILAC it could be a measurement of the MS1 area divided by the fitting curve quality.
     + Column 5: protein accession [OPTIONAL]. This column can be avoided if a fasta file is provided with the 'fasta_file' parameter.
 
-**quantChannels = LIGHT/HEAVY**
+**isobaricRatioType = Rc/Ri**  
+This paramter defines which type of ratio is used when using isobaric isotopologues approach, that is, when inputType = CENSUS_CHRO.  
+If this parameter is used with other inputType different than CENSUS_CHRO, it will throw an error. Similarly, if this parameter is empty or is not present when inputType - CENSUS_CHRO, it will throw an error.
+  
+**quantChannels = LIGHT/HEAVY**  
 In case of having input files containing more than 2 channels (Light over Heavy), you should specify here which ones you want to use for getting the ratios of the analysis.  
 The format is a ratio of supported labels (separating them by '/').  
 Possible values of labels are: *LIGHT, HEAVY, MEDIUM, TMT_6PLEX_126, TMT_6PLEX_127, TMT_6PLEX_128, TMT_6PLEX_129, TMT_6PLEX_130, TMT_6PLEX_131, N14, N15.*  
