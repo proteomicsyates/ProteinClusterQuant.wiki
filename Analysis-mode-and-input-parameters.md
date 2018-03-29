@@ -199,6 +199,12 @@ Default value if not provided: FALSE.
 **fastaFile = FILEPATH**  
 Full path in which a FASTA database file is located  
 
+**lookInUniprotForProteoforms = TRUE/FALSE**  
+If this parameter is TRUE, PCQ will consider all the proteoforms for the input proteins that are available in UniprotKB. This will include available isoforms but also alternative products, mutations, sequence conflicts, etc...
+Even if these proteins were not searched before, they will be taken into account when building the network between proteins and peptides.
+Default value if not provided: FALSE.
+  
+  
 ### Input files and folders parameters
 
 **inputFilePath = FILEPATH**   
