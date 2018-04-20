@@ -256,6 +256,11 @@ Example: _outputSuffix = 3PSMsPerPeptideNode_NoSingletons_
 ### Species comparison parameters
 _These parameters are meant for experiments in which each of the sample used for relative quantification may be from a different species.  If two different species have been labelled heavy and light, respectively, these parameters will allow the program to estimate the number of incorrect quantifications. Needs to match with the scientific annotation of the species in Uniprot._  
   
+**ignoreTaxonomies = TRUE/FALSE**
+When this is set to TRUE, taxonomies from proteins will be ignored and the following parameters will be also ignored.
+This parameter should be set to TRUE when analyzing single species samples if the number of proteins is big and the proteins have not UniprotKB accessions, because to parse taxonomy from protein description is expensive for big datasets.
+Default value if not provided: FALSE  
+  
 **lightSpecies = TEXT**  
 Species that was labeled light. When this parameter is set, some statistics are shown in the output summary file.  
 Example: _lightSpecies = Drosophila virilis_  
