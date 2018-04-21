@@ -230,7 +230,7 @@ This parameter is optional.
 This parameter points to the folder where the UniProt annotations are going to be automatically stored in the machine were PCQ runs. UniProt annotations are retrieved from the latest version of UniProtKB in order to associate gene names, taxonomies, etc... that may not be available in the protein description line provided in the input files.  
 This process may take some time and some disk space, depending on the dataset size. However, once the annotations are locally stored, PCQ will retrieve the annotations from the local resource, taking just a few seconds.  
 Default value if not provided: the system user's home directory.  
-Example: _uniprotReleasesFolder = C:\\Users\\Salva\\Desktop\\tmp\\uniprotKB_  
+Example: *uniprotReleasesFolder = C:\\Users\\Salva\\Desktop\\tmp\\uniprotKB  *  
   
 **uniprotVersion = FORMATED_DATE**  
 This parameter states the Uniprot release to use, corresponding to the subfolder name created in the folder stated by the uniprotReleasesFolder.  
@@ -251,6 +251,11 @@ Example: _outputPrefix = Fibulin_LacZ_OLD_DB_
 Suffix appended to all output files.  
 This parameter is required.  
 Example: _outputSuffix = 3PSMsPerPeptideNode_NoSingletons_  
+  
+**recognizeACCFormat = TRUE/FALSE**
+If this parameter is set to TRUE, PCQ will try to extract a known formatted accession from the accessions in the input files. For example, having *sp|P12345|P2P_HUMAN*, it will be recognized as an *Uniprot* accession as* P12345*.  
+Set this parameter to FALSE, any accession will be parsed as it is. This will be appropriate for non standard accessions in order to save parsing time.  
+Default value if not provided: *FALSE*  
   
 ***
 ### Species comparison parameters
