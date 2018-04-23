@@ -253,8 +253,8 @@ This parameter is required.
 Example: _outputSuffix = 3PSMsPerPeptideNode_NoSingletons_  
   
 **recognizeACCFormat = TRUE/FALSE**
-If this parameter is set to TRUE, PCQ will try to extract a known formatted accession from the accessions in the input files. For example, having *sp|P12345|P2P_HUMAN*, it will be recognized as an *Uniprot* accession as* P12345*.  
-Set this parameter to FALSE, any accession will be parsed as it is. This will be appropriate for non standard accessions in order to save parsing time.  
+If this parameter is set to TRUE, PCQ will try to extract a known formatted accession from the protein accessions in the input files. For example, having *sp|P12345|P2P_HUMAN*, it will be recognized as an *Uniprot* accession as* P12345*. NCBI gi and IPI accessions can also be recognized.   
+Set this parameter to FALSE, any accession will be taken as it is in the input files without any particular parsing. This will be appropriate for non standard accessions in order to save parsing time.  
 Default value if not provided: *TRUE*  
   
 ***
