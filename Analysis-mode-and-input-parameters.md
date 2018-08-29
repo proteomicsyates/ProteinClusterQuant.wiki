@@ -43,6 +43,20 @@ In case this toggle is set to TRUE, peptides modified and not modified will be c
 In case the toggle is set to TRUE peptide nodes of individual peptides that are connected to exactly the same protein nodes are collapsed into one single peptide node.  It reduces peptide node redundancies in connected components.  
 Default value if not provided: TRUE  
    
+**collapsePeptidesBySites = TEXT, TEXT, ...**
+In case of having site specific quantitative data, you can specify here in which aminoacid(s) you get the ratios for, and therefore PCQ will perform differently 2 things:  
+   - PCQ will parse isobaric isotopologues ratios accordingly to the sites (discarding isobaric ratios from ions that do not exclusively contribute to the site specificity of the quantitation).  
+   - PCQ will collapse peptide nodes by sites in proteins. So different peptides that cover the same site of the same proteins, are collapsed together.  
+The values of this property is a comma separated list of aminoacid letters, or just one aminoacid letter if the quantitation has only been performed in one particular aminoacid.  
+If this property is not present or is empty, the peptides will be collapsed by how they are shared with proteins.  
+    
+**collapsePeptidesByPTMs = TRUE/FALSE**  
+In case of having a PTM analysis you may want to quantify the PTM positions in the proteins. For that purpose, this parameter set to TRUE will collapse all peptides that contain the same PTM position of their corresponding proteins in a single peptide node. In other words, quantitative values for peptides containing the same PTM will be averaged together even not coming from peptides with the same peptide sequence.
+Default value if not provided: FALSE 
+
+**getMaxNumPTMsPerProtein = NUMERIC_VALUE**  
+In case of setting collapsePeptidesByPTMs=TRUE, that is, for PTM quantitative analysis, PCQ will collect alldetected PTM sites for each protein and then, it will create a protein node with all combinations of PTMs that support the detected peptides. So, for example, for a protein _p_ with 3 different PTM sites, there will be 2^3-1 = 7 possible protein nodes: 
+
 **collapseIndistinguishableProteins = TRUE/FALSE**  
 In case the toggle is set to TRUE protein nodes of individual proteins that are connected to exactly the same peptide nodes are collapsed into one single protein node. It reduces protein node redundancies in a connected component.  
 Default value if not provided: TRUE   
