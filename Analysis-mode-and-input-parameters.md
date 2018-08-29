@@ -43,7 +43,7 @@ In case this toggle is set to TRUE, peptides modified and not modified will be c
 In case the toggle is set to TRUE peptide nodes of individual peptides that are connected to exactly the same protein nodes are collapsed into one single peptide node.  It reduces peptide node redundancies in connected components.  
 Default value if not provided: TRUE  
    
-**collapsePeptidesBySites = TEXT, TEXT, ...**
+**collapsePeptidesBySites = TEXT, TEXT, ...**  
 In case of having site specific quantitative data, you can specify here in which aminoacid(s) you get the ratios for, and therefore PCQ will perform differently 2 things:  
    - PCQ will parse isobaric isotopologues ratios accordingly to the sites (discarding isobaric ratios from ions that do not exclusively contribute to the site specificity of the quantitation).  
    - PCQ will collapse peptide nodes by sites in proteins. So different peptides that cover the same site of the same proteins, are collapsed together.  
