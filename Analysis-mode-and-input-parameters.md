@@ -115,6 +115,7 @@ More detailed cases are shown in these examples:
  * If useMayorityRulesForInfinities=FALSE and we have +INF, +INF, +INF, +2.5, +1.5, then the averaged value will be +2.0.
  * If useMayorityRulesForInfinities=TRUE and we have +INF, +INF, +INF, +2.5, +1.5, +4.0 then the averaged value will be +4.0.
  * If useMayorityRulesForInfinities=FALSE and we have +INF, +INF, +INF, +2.5, then the averaged value will be +2.5.
+Default value if not provided: TRUE. 
 
 ***
 ### Peptide node ratio calculation algorithm parameters  
