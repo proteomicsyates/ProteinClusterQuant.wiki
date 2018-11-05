@@ -103,9 +103,11 @@ Default value if not provided: 0.
 **skipSingletons = TRUE/FALSE**  
 This parameter is only valid MS1-based quantitation data (like SILAC) and inputType = CENSUS_OUT.  
 When this parameter is set to TRUE, the singletons (quantified peptides only detected in one of the two conditions) are skipped and not considered in further analysis.  
+Default value if not provided: FALSE.  
   
 **labelSwap = TRUE/FALSE**  
 This parameter should only be set to TRUE when a label swap experiment is analyzed, e.g. experiments are analyzed simultaneously in which sample 1 was labeled light and sample 2 heavy in one experiment(s) and sample 1 labeled heavy and sample 2 labeled light in another set of experiments.  
+Default value if not provided: FALSE.  
 
 **useMayorityRulesForInfinities = TRUE/FALSE**  
 This parameter states how to proceed when averaging set of ratios containing INFINITY values (either positive or negative).  
