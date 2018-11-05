@@ -107,6 +107,15 @@ When this parameter is set to TRUE, the singletons (quantified peptides only det
 **labelSwap = TRUE/FALSE**  
 This parameter should only be set to TRUE when a label swap experiment is analyzed, e.g. experiments are analyzed simultaneously in which sample 1 was labeled light and sample 2 heavy in one experiment(s) and sample 1 labeled heavy and sample 2 labeled light in another set of experiments.  
 
+** useMayorityRulesForInfinities = TRUE/FALSE**
+This parameter states how to proceed when averaging set of ratios containing INFINITY values (either positive or negative).  
+If this parameter is set to true, the mayority rule is applied, which means that if there are more non-infinity ratios than infinities, then it will report the average of the ratios, otherwise report the infinity.  
+More detailed cases are shown in these examples:  
+ * If useMayorityRulesForInfinities=TRUE and we have +INF, +INF, +INF, +2.5, +1.5, then the averaged value will be +INF.
+ * If useMayorityRulesForInfinities=FALSE and we have +INF, +INF, +INF, +2.5, +1.5, then the return value will be +2.0.
+ * If useMayorityRulesForInfinities=TRUE and we have +INF, +INF, +INF, +2.5, +1.5, +4.0 then the return value will be +4.0.
+ * If useMayorityRulesForInfinities=FALSE and we have +INF, +INF, +INF, +2.5, then the return value will be +2.5.
+
 ***
 ### Peptide node ratio calculation algorithm parameters  
 
