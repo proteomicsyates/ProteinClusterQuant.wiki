@@ -23,4 +23,7 @@ Here we show how to setup SanXot in the PCQ analysis software:
 **Required Python installations and dependencies**
 1. Download (by right click and "save target") [get-pip](https://bootstrap.pypa.io/get-pip.py) to local drive.
 2. At the command prompt, navigate to the directory containing _get-pip.py_ and run `python get-pip.py` which creates files in _C:\Python27\Scripts_, including pip2, pip2.7 and pip.
-3. Still at the command prompt, go to C:\Python27\Scripts and run `pip2.7.exe install numpy`
+3. Still at the command prompt, go to C:\Python27\Scripts and run the following commands to install some required dependencies:
+   * `pip2.7.exe install numpy`
+   * `pip2.7.exe install matplotlib`
+   * `pip2.7.exe install scipy`
