@@ -19,11 +19,13 @@ Here we show how to setup SanXot in the PCQ analysis software:
     * significantFDRThreshold = 0.05  
   
 **Note 2:** _For running SanXot under a different platform you will need a compatible version of SanXot software, which may not be available for now (contact **jvazquez** at **cnic.es** in any case)._
-
-**Required Python installations and dependencies**
-1. Download (by right click and "save target") [get-pip](https://github.com/proteomicsyates/ProteinClusterQuant/raw/master/get-pip.py) to local drive.
-2. At the command prompt, navigate to the directory containing _get-pip.py_ and run `python get-pip.py` which creates files in _C:\Python27\Scripts_, including pip2, pip2.7 and pip.
-3. Still at the command prompt, go to C:\Python27\Scripts and run the following commands to install some required dependencies:
+  
+  
+**If you got the python scripts from **jvazquez** at **cnic.es** this are the required Python installations and dependencies**
+1. Download and install python 2.7.
+2. Download (by right click and "save target") [get-pip](https://github.com/proteomicsyates/ProteinClusterQuant/raw/master/get-pip.py) to local drive.
+3. At the command prompt, navigate to the directory containing _get-pip.py_ and run `python get-pip.py` which creates files in _C:\Python27\Scripts_, including pip2, pip2.7 and pip.
+4. Still at the command prompt, go to C:\Python27\Scripts and run the following commands to install some required dependencies:
    * `pip2.7.exe install numpy`
    * `pip2.7.exe install matplotlib`
    * `pip2.7.exe install scipy`
