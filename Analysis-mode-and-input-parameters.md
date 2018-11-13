@@ -50,14 +50,14 @@ In case of having site specific quantitative data, you can specify here in which
 The values of this property is a comma separated list of aminoacid letters, or just one aminoacid letter if the quantitation has only been performed in one particular aminoacid.  
 If this property is not present or is empty, the peptides will be collapsed by how they are shared with proteins.  
     
-**collapsePeptidesByPTMs = = TEXT,TEXT  
-##	In case of having a PTM analysis you may want to quantify the PTM positions in the proteins. In other words, quantitative values for peptides containing the same PTM will be averaged together even when they are not coming from peptides with the same sequence.  
-##	For that purpose, this parameter will specify which PTMs you want to use to collapse quantitative values.
-##	The value of this parameter is a comma separated string collection in which each string is like:
-## 	- "+79.96@PST", meaning, ptms with a mass shift of +79.96 at P,S or T aminoacids
-##	- "K", meaning, any ptm at K aminoacid
-##	- "+79.96", meaning, any aminoacid with mass shift of +79.96
-
+**collapsePeptidesByPTMs = = TEXT, TEXT, ...**  
+In case of having a PTM analysis you may want to quantify the PTM positions in the proteins. In other words, quantitative values for peptides containing the same PTM will be averaged together even when they are not coming from peptides with the same sequence.  
+For that purpose, this parameter will specify which PTMs you want to use to collapse quantitative values.  
+The value of this parameter is a comma separated string collection in which each string is like:
+   - "+79.96@PST", meaning, ptms with a mass shift of +79.96 at P,S or T aminoacids
+   - "K", meaning, any ptm at K aminoacid
+   - "+79.96", meaning, any aminoacid with mass shift of +79.96
+   
 **maxNumPTMsPerProtein = NUMERIC_VALUE**  
 In case of setting collapsePeptidesByPTMs=TRUE, that is, for PTM quantitative analysis, PCQ will collect all detected PTM sites for each protein and then, it will create a protein node with all combinations of PTMs that support the detected peptides.  
 So, for example, for a protein _p_ with 3 different PTM sites (_PTM1-3_), there will be 2^3 = **8** possible protein nodes: non modified _p_, _p_ with _PTM1_,_p_ with _PTM2_,_p_ with _PTM3_, _p_ with _PTM1_ and _PTM2_, _p_ with _PTM1_ and _PTM3_, _p_ with _PTM2_ and _PTM3_, _p_ with _PTM1_ and _PTM2_ and _PTM3_.  
