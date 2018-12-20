@@ -1,4 +1,39 @@
-Let's say that we have 10 PCQ runs that comes from the analysis of the surface accessibility of 10 different samples.  
+The program is encoded in the class `edu.scripps.yates.pcq.quantsite.QuantSiteOutputComparator`.  
+Having the jar file QuantSiteoutputcomparator.jar:  
+
+Therefore the command to use it is:  
+```
+java -jar QuantSitecomparator.jar -f /home/salvador/file_with_paths -out output -RInf 1000 -number_sigmas 2
+```
+An explanation of the parameters:
+```
+ java -jar QuantSiteoutputComparator.jar
+with the following parameters:
+ -f,--input_file <arg>             [MANDATORY] Full path to a file containing pairs (separated by TAB) of sample names and full path to the
+                                   peptideNodeTable of a PCQ run to compare
+ -md,--minimum_discoveries <arg>   [OPTIONAL] minimum number of discoveries (significantly different between two samples) required for a quantified
+                                   site to be in the output files. If not provided, there will be no minimum number, although no quant sites without
+                                   any significantly different site between 2 samples will be reported in the Excel output file.
+ -ns,--number_sigmas <arg>         [OPTIONAL] number of sigmas that will be used to decide whether an INFINITY ratio is significantly different than a
+                                   FINITE ratio.
+                                   If R1=POSITIVE_INFINITY and R2 < avg_distribution + ns*sigma_distribution_of_ratios, then R2 is significantly
+                                   different.
+                                   If R1=NEGATIVE_INFINITY and R2 > avg_distribution + ns*sigma_distribution_of_ratios, then R2 is significantly
+                                   different.
+ -out,--output_file_name <arg>     [MANDATORY] Output file name that will be created in the current folder
+ -pvc,--pvalue_correction <arg>    [OPTIONAL] p-value correction method to apply. Valid values are: BH,BY,BONFERRONI,HOCHBERG,HOLM,HOMMEL. If not
+                                   provided, the method will be BY (Reference: Yoav Benjamini, Daniel Yekutieli, "The control of the false discovery
+                                   rate in multiple testing under dependency", Ann. Statist., Vol. 29, No. 4 (2001), pp. 1165-1188,
+                                   DOI:10.1214/aos/1013699998 JSTOR:2674075)
+ -qvt,--qvalue_threshold <arg>     [OPTIONAL] q-value threshold to apply to the corrected p-values. A value between 0 and 1 is permitted. If not
+                                   provided, a threshold of 0.05 will be applied.
+ -RInf,--replace_infinity <arg>    [OPTIONAL] -RInf replaces +/- Infinity with a user defined (+/-) value in the output summary table file
+
+```
+
+### Detailed method explanation:
+Let's say that we have 10 PCQ runs that comes from the analysis of the surface accessibility of 10 different samples. 
+ 
 Quantitative ratios for each quantified site are read from the output of the individual 10 PCQ runs. The actual values that are read are the mean and the standard deviation, that is, the peptide node ratio and the associated standard deviation of the individual ratios measured for each quantified site.  
 
 Then, for each quantified site, I build a matrix 10x10, where I store a t-test result comparing the ratios of that site in each pairwise sample comparison.  
