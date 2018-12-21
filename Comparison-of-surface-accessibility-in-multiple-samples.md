@@ -32,38 +32,25 @@ with the following parameters:
 ```
 
 ### Detailed method explanation:
-Let's say that we have 10 PCQ runs that comes from the analysis of the surface accessibility of 10 different samples. 
- 
-Quantitative ratios for each quantified site are read from the output of the individual 10 PCQ runs. The actual values that are read are the mean and the standard deviation, that is, the peptide node ratio and the associated standard deviation of the individual ratios measured for each quantified site.  
-
-Then, for each quantified site, I build a matrix 10x10, where I store a t-test result comparing the ratios of that site in each pairwise sample comparison.  
-
-The t-test is performed as a two sample t-test between the individual ratio measurements of the site in one sample against the individual ratio measurements of the same site in the other sample. In practice the mean and standard deviation values are used to calculate the t-test.  
-
-For cases in which we have infinity ratios as the peptide node ratio, which means that, using the majority rule, the majority of the individual ratio measurements in the quant site’s peptide node were infinities of the same sign, we consider the t-test as:
-  - If we have infinities in both samples: 
-    - significant if the signs of the infinities are opposite
-    - non-significant if the sign of the infinities is the same
-  - If only one sample is infinity, we calculate the total mean and deviations of the whole ratio distribution which in this case are -5.027 and 1.96 respectively, and
-    - If the infinity is positive and the non-infinity is less than the total average + 2 * total stdev, it is significant
-    - If the infinity is negative and the non-infinity is greater than the total average + 2 * total stdev, it is significant.
-  - Otherwise it is not significant.  
-
-Any significant value coming out from the infinities rules is a “p-value=0.0” in the t-test matrix, however these 0.0 p-values are not considered for the following p-value correction.  
-
-In case of having just one measurement in any of the peptide node ratios of the samples or in case of having a NaN ratio in any of the peptide node ratios of the samples compared, the matrix value will be a NaN.  
-
-Once all the matrixes are filled, we correct for multiple hypothesis testing using the BY method (*) in the following way:
-  - The p-value correction is performed with all the p-values coming out from the comparison of all the quant sites between two samples, so in this way, we perform 45 p-value corrections for each of the 45 comparisons between the 10 samples.  
-
-Then, we count the number of discoveries (**) per quantified site, that is, the number of times that a quantified site is significantly different between two samples. The program will output the distribution of number of discoveries, that is, how many quant sites have N discoveries, how many quant sites have N-1 discoveries…how many quant sites have 1 discovery.
-
-The program outputs:
-  - A single TSV file with the values used to calculate the p-values per each quantified site in each sample (output_comparison.tsv)
-  - A single text file with the matrixes of p-values per each of the quantified sites (output_comparison_QVALUES_matrixes.txt). The quantified sites are sorted by descending number of discoveries.
-  - A single Excel file with the matrixes of p-values per each of the quantified sites, having each quantified site in a different sheet. The quantified sites are sorted by descending number of discoveries.
-
-
-
-(*) Yoav Benjamini, Daniel Yekutieli, "The control of the false discovery rate in multiple testing under dependency", Ann. Statist., Vol. 29, No. 4 (2001), pp. 1165-1188, DOI:10.1214/aos/1013699998 JSTOR:2674075
-(**) a discovery means a p-value < than the threshold 0.05 in a comparison of ratios between two samples.
+PCQ_site_comparator is a post analysis tool that statistically compares the relative abundance of individual peptide nodes or sites across multiple samples.  It reports back the difference in ratio values as well as the corresponding p-value for each pairwise comparison.  Quantitative ratios (mean and standard deviation) for each quantified site are analyzed from multiple PCQ runs. A pairwise t-test is performed for each quantified site that is represented as peptide node in PCQ, and the t-test result stored in a pairwise sample comparison matrix that encompasses all samples. The t-test is a two sample t-test between the individual ratio measurements of the site in one sample against the individual ratio measurements of the same site in the other sample.  
+Peptide nodes may not be quantified with a relative ratio value but might be only *“light”* or *“heavy”* which is an infinity value upon logarithmic conversion. If a peptide node encompasses several individual infinity measurements, pcq applies a “majority rules” approach. If several infinity values of opposite sign are present, the majority of the individual ratio measurements in the quant site’s peptide node were infinities of the same sign is further considered in pcq_site_comparator.  If in the pairwise sample comparison both samples are infinity and the signs of the infinities are opposite, it is significant, and if the sign of the infinities is the same, it is non-significant.  
+In cases wherein the site was measured with a ratio value in one sample and infinity in the second sample, the infinity value is replaced with the average mean and standard deviation (rmean , SDmean) of all ratio measurements of the respective sample.  The following rules decide whether the ratio value of the first sample is significant if:  
+  - rexp1 < rmean + 2 \*SDmean for rexp1 > 0 and
+  - rexp1 > rmean + 2 \*SDmean for rexp1 < 0.  
+  
+The results of this test for significance is displayed as a *p-value* of “0.0” in the sample comparison matrix.  
+In the absence of any value in one the of samples, the pairwise comparison with denote a *“NaN”*.  
+All other *p-values* expect the ones described above, are corrected for multiple hypothesis testing (1).  
+Finally, for all pairwise comparisons in the sample comparison matrix, all entries are counted that display a *p-value* < 0.05 (user defined threshold). PCQ_site_comparator outputs the distribution of number of discoveries per site for further evaluation.  
+  
+The program outputs:  
+  - A single TSV file with the values used to calculate the p-values per each quantified site in each sample (output_comparison.tsv).  
+  - A single text file with the matrixes of p-values per each of the quantified sites (output_comparison_QVALUES_matrixes.txt). The quantified sites are sorted by descending number of discoveries.  
+  - A single Excel file with the matrixes of p-values per each of the quantified sites, having each quantified site in a different sheet. The quantified sites are sorted by descending number of discoveries.  
+   
+   
+   
+   
+**References**  
+(\*) Yoav Benjamini, Daniel Yekutieli, "The control of the false discovery rate in multiple testing under dependency", Ann. Statist., Vol. 29, No. 4 (2001), pp. 1165-1188, DOI:10.1214/aos/1013699998 JSTOR:2674075  
+(\**) a discovery means a p-value < than the threshold 0.05 in a comparison of ratios between two samples.  
