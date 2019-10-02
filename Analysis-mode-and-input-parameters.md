@@ -5,6 +5,7 @@ ProteinClusterQuant analysis uses an input parameter file that is a text file co
 + [[Peptide node ratio calculation algorithm parameters|Analysis mode and input parameters#peptide-node-ratio-calculation-algorithm-parameters]]
 + [[Protein pair analysis parameters|Analysis mode and input parameters#protein pair analysis parameters]]
 + [[Peptide sequence alignment parameters|Analysis mode and input parameters#peptide sequence alignment parameters]]
++ [[PSEA-Quant input file generator|Analysis mode and input parameters#psea-quant-input-file-generator]]
 + [[Parameters to properly read in the database and assign peptides to proteins|Analysis mode and input parameters#parameters-to-properly-read-in-the-database-and-assign-peptides-to-proteins]]
 + [[Input files and folders parameters|Analysis mode and input parameters#input files and folders parameters]]
 + [[Additional output files parameters|Analysis mode and input parameters#additional output files parameters]]
