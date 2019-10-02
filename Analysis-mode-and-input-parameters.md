@@ -199,6 +199,12 @@ Default value if not provided: 6.
 Example: _minConsecutiveIdenticalAlignment = 6_  
   
 ***
+### PSEA-Quant input file generator
+**writePSEAQuantInputFiles = TRUE/FALSE**
+Whether to write or not output files that will be able to serve as input files for the PSEA-Quant annotation enrichment analysis.
+Default value if not provided: TRUE
+
+***
 ### Parameters to properly read in the database and assign peptides to proteins  
 
 _In case the input files doesn't contains all the peptide-to-protein connections (because the software who generated them remove some of the subset proteins or performed a protein inference heuristic), you can use a protein sequence database in order to map all the possible peptide-to-protein connections without losing any isoform for example.   _
