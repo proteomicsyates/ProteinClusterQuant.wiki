@@ -201,10 +201,10 @@ Example: _minConsecutiveIdenticalAlignment = 6_
   
 ***
 ### PSEA-Quant input file generator
-**writePSEAQuantInputFiles = TRUE/FALSE**
-Whether to write or not output files that will be able to serve as input files for the PSEA-Quant annotation enrichment analysis.
-Default value if not provided: TRUE
-
+**writePSEAQuantInputFiles = TRUE/FALSE**  
+Whether to write or not output files that will be able to serve as input files for the PSEA-Quant annotation enrichment analysis.  
+Default value if not provided: TRUE  
+  
 ***
 ### Parameters to properly read in the database and assign peptides to proteins  
 
